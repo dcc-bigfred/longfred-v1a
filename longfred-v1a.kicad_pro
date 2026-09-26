@@ -657,17 +657,21 @@
     "top_level_sheets": [
       {
         "filename": "longfred-v1a.kicad_sch",
-        "name": "Główny",
+        "name": "main",
         "uuid": "a5b3c979-7dae-4948-9349-006ca57a641b"
       }
     ],
-    "used_designators": "#FLG1,C9,J1,J5-6,U1,U3-6,SW1-16,#PWR1-74",
+    "used_designators": "R22,L1,L3,#FLG1,C9,C14-16,J1,J4-6,U1,U3-6,SW1-16,#PWR1-74",
     "variants": []
   },
   "sheets": [
     [
       "a5b3c979-7dae-4948-9349-006ca57a641b",
-      "Główny"
+      "main"
+    ],
+    [
+      "d568e950-120f-4627-9d2c-61daf4f12ae7",
+      "rf"
     ]
   ],
   "text_variables": {},
