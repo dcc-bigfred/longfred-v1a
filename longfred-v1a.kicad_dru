@@ -7,3 +7,11 @@
 (rule "J1 NPTH USB4105"
     (constraint hole_clearance (min 0.19mm))
     (condition "A.intersectsCourtyard('J1') && B.intersectsCourtyard('J1')"))
+
+
+(rule "RF_KO: obce sciezki i przelotki"
+  (condition "A.intersectsArea('RF_KO') && A.NetName != 'GND' && A.NetName != 'Net-(J4-In)'")
+  (constraint disallow track via))
+(rule "RF_KO: obce footprinty"
+  (condition "A.Type == 'Footprint' && A.intersectsArea('RF_KO') && A.Reference != 'J4'")
+  (constraint disallow footprint))

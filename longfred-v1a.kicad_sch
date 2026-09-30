@@ -11695,7 +11695,7 @@
 		)
 		(uuid "201cd60b-a851-4631-ad18-afe2b2d041aa")
 	)
-	(label "USB_D_MINUS_MCU"
+	(label "USB_MCU_D-"
 		(at 179.07 243.84 0)
 		(effects
 			(font
@@ -11815,6 +11815,16 @@
 		)
 		(uuid "471d68b6-4e3e-4d17-ac4e-1451d7f22fc6")
 	)
+	(label "VIN_LDO"
+		(at 199.39 49.53 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "4899032c-25da-4a4a-9cb1-4e19f5e44b17")
+	)
 	(label "MCP_RST"
 		(at 227.33 113.03 180)
 		(effects
@@ -11855,7 +11865,7 @@
 		)
 		(uuid "57acb4f3-3f78-49db-8cca-122b681127dc")
 	)
-	(label "USB_D_MINUS_MCU"
+	(label "USB_MCU_D-"
 		(at 64.77 40.64 0)
 		(effects
 			(font
@@ -12145,7 +12155,7 @@
 		)
 		(uuid "ade6c3fb-4c59-4eba-8209-14cfbbc3699a")
 	)
-	(label "USB_D_PLUS_MCU"
+	(label "USB_MCU_D+"
 		(at 179.07 246.38 0)
 		(effects
 			(font
@@ -12175,7 +12185,7 @@
 		)
 		(uuid "b56c6921-9ec2-4c76-acf6-bad4c4d01fa3")
 	)
-	(label "USB_D_PLUS_MCU"
+	(label "USB_MCU_D+"
 		(at 64.77 45.72 0)
 		(effects
 			(font
@@ -12394,6 +12404,16 @@
 			(justify right bottom)
 		)
 		(uuid "f9c7250d-5db6-401a-82b0-7e9325780b4c")
+	)
+	(label "VBUS"
+		(at 63.5 20.32 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "fc8d9767-2c85-4adc-ad31-4ea98b36788b")
 	)
 	(label "EPD_CS"
 		(at 360.68 176.53 0)

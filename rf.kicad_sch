@@ -786,6 +786,16 @@
 		)
 		(uuid "0641388c-396b-4c9d-a189-53e24da0637a")
 	)
+	(label "ANT"
+		(at 68.58 66.04 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "9c4d3e9a-857d-4885-903c-4ee63a923029")
+	)
 	(hierarchical_label "RF_ANT"
 		(shape input)
 		(at 35.56 31.75 0)
