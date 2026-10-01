@@ -10,8 +10,11 @@
 
 
 (rule "RF_KO: obce sciezki i przelotki"
-  (condition "A.intersectsArea('RF_KO') && A.NetName != 'GND' && A.NetName != 'Net-(J4-In)'")
+  (condition "A.intersectsArea('RF_KO') && A.NetName != 'GND' && A.NetName != '/rf/ANT'")
   (constraint disallow track via))
 (rule "RF_KO: obce footprinty"
   (condition "A.Type == 'Footprint' && A.intersectsArea('RF_KO') && A.Reference != 'J4'")
   (constraint disallow footprint))
+(rule "RF: odstep wylewki"
+  (constraint clearance (min 0.3mm))
+  (condition "A.NetClass == 'RF' && B.Type == 'Zone'"))

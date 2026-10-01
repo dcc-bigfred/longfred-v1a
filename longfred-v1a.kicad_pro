@@ -524,6 +524,53 @@
         "via_diameter": 0.6,
         "via_drill": 0.3,
         "wire_width": 6
+      },
+      {
+        "clearance": 0.15,
+        "name": "3V3",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 1,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.4,
+        "tuning_profile": ""
+      },
+      {
+        "clearance": 0.15,
+        "name": "Power",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 2,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.5,
+        "tuning_profile": ""
+      },
+      {
+        "clearance": 0.15,
+        "name": "RF",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 4,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.16,
+        "tuning_profile": ""
+      },
+      {
+        "clearance": 0.15,
+        "diff_pair_gap": 0.17,
+        "diff_pair_width": 0.15,
+        "name": "USB",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 3,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.15,
+        "tuning_profile": ""
+      },
+      {
+        "clearance": 0.15,
+        "name": "VBUS",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 0,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.8,
+        "tuning_profile": ""
       }
     ],
     "meta": {
@@ -531,7 +578,48 @@
     },
     "net_colors": null,
     "netclass_assignments": null,
-    "netclass_patterns": []
+    "netclass_patterns": [
+      {
+        "netclass": "VBUS",
+        "pattern": "/VBUS"
+      },
+      {
+        "netclass": "RF",
+        "pattern": "/rf/*"
+      },
+      {
+        "netclass": "USB",
+        "pattern": "/USB_MCU_D*"
+      },
+      {
+        "netclass": "Power",
+        "pattern": "/PMID"
+      },
+      {
+        "netclass": "Power",
+        "pattern": "/SYS"
+      },
+      {
+        "netclass": "Power",
+        "pattern": "/BAT_CELL"
+      },
+      {
+        "netclass": "Power",
+        "pattern": "/VBUS_FILT"
+      },
+      {
+        "netclass": "Power",
+        "pattern": "/VIN_LDO"
+      },
+      {
+        "netclass": "Power",
+        "pattern": "/SW"
+      },
+      {
+        "netclass": "3V3",
+        "pattern": "+3V3"
+      }
+    ]
   },
   "pcbnew": {
     "last_paths": {

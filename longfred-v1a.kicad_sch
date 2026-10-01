@@ -12456,7 +12456,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Button_Switch_SMD:SW_SPST_TL3305C"
+		(property "Footprint" "longfred:SW_SPST_TL3305C"
 			(at 111.76 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -13889,7 +13889,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Button_Switch_SMD:SW_SPST_TL3305C"
+		(property "Footprint" "longfred:SW_SPST_TL3305C"
 			(at 88.9 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -14082,7 +14082,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Button_Switch_SMD:SW_SPST_TL3305C"
+		(property "Footprint" "longfred:SW_SPST_TL3305C"
 			(at 134.62 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -14352,7 +14352,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Button_Switch_SMD:SW_SPST_TL3305C"
+		(property "Footprint" "longfred:SW_SPST_TL3305C"
 			(at 140.97 99.06 0)
 			(hide yes)
 			(show_name no)
@@ -15127,7 +15127,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Button_Switch_SMD:SW_SPST_TL3305C"
+		(property "Footprint" "longfred:SW_SPST_TL3305C"
 			(at 153.67 99.06 0)
 			(hide yes)
 			(show_name no)
@@ -16592,7 +16592,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Button_Switch_SMD:SW_SPST_TL3305C"
+		(property "Footprint" "longfred:SW_SPST_TL3305C"
 			(at 123.19 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -18331,7 +18331,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Button_Switch_SMD:SW_SPST_TL3305C"
+		(property "Footprint" "longfred:SW_SPST_TL3305C"
 			(at 312.42 127 0)
 			(hide yes)
 			(show_name no)
@@ -18747,7 +18747,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Button_Switch_SMD:SW_SPST_TL3305C"
+		(property "Footprint" "longfred:SW_SPST_TL3305C"
 			(at 104.14 99.06 0)
 			(hide yes)
 			(show_name no)
@@ -19255,7 +19255,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Button_Switch_SMD:SW_SPST_TL3305C"
+		(property "Footprint" "longfred:SW_SPST_TL3305C"
 			(at 76.2 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -19990,7 +19990,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Button_Switch_SMD:SW_SPST_TL3305C"
+		(property "Footprint" "longfred:SW_SPST_TL3305C"
 			(at 166.37 99.06 0)
 			(hide yes)
 			(show_name no)
@@ -20183,7 +20183,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Button_Switch_SMD:SW_SPST_TL3305C"
+		(property "Footprint" "longfred:SW_SPST_TL3305C"
 			(at 128.27 99.06 0)
 			(hide yes)
 			(show_name no)
@@ -20363,7 +20363,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Button_Switch_SMD:SW_SPST_TL3305C"
+		(property "Footprint" "longfred:SW_SPST_TL3305C"
 			(at 64.77 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -22130,7 +22130,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Button_Switch_SMD:SW_SPST_TL3305C"
+		(property "Footprint" "longfred:SW_SPST_TL3305C"
 			(at 100.33 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -23463,7 +23463,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Button_Switch_SMD:SW_SPST_TL3305C"
+		(property "Footprint" "longfred:SW_SPST_TL3305C"
 			(at 146.05 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -24751,7 +24751,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Button_Switch_SMD:SW_SPST_TL3305C"
+		(property "Footprint" "longfred:SW_SPST_TL3305C"
 			(at 115.57 99.06 0)
 			(hide yes)
 			(show_name no)
@@ -26487,7 +26487,7 @@
 				)
 			)
 		)
-		(property "Footprint" "longfred:NCP167_XDFN4"
+		(property "Footprint" "Package_DFN_QFN:OnSemi_XDFN4-1EP_1.0x1.0mm_EP0.52x0.52mm"
 			(at 190.5 63.5 0)
 			(hide yes)
 			(show_name no)
