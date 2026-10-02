@@ -618,6 +618,10 @@
       {
         "netclass": "3V3",
         "pattern": "+3V3"
+      },
+      {
+        "netclass": "RF",
+        "pattern": "/RF_ANT"
       }
     ]
   },
