@@ -9427,7 +9427,7 @@
 	)
 	(wire
 		(pts
-			(xy 217.17 133.35) (xy 227.33 133.35)
+			(xy 217.17 133.35) (xy 237.49 133.35)
 		)
 		(stroke
 			(width 0)
@@ -9607,7 +9607,7 @@
 	)
 	(wire
 		(pts
-			(xy 217.17 135.89) (xy 227.33 135.89)
+			(xy 217.17 135.89) (xy 237.49 135.89)
 		)
 		(stroke
 			(width 0)
@@ -10467,6 +10467,16 @@
 	)
 	(wire
 		(pts
+			(xy 237.49 135.89) (xy 237.49 137.16)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ab2db021-0822-4a0a-8840-cbd1e7c9d91b")
+	)
+	(wire
+		(pts
 			(xy 261.62 170.18) (xy 318.77 170.18)
 		)
 		(stroke
@@ -10924,6 +10934,16 @@
 			(type default)
 		)
 		(uuid "cd21018d-1dd7-47ce-bd87-44f217831434")
+	)
+	(wire
+		(pts
+			(xy 237.49 133.35) (xy 237.49 132.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cd2e2968-7cc0-491f-a94b-5ee02a05f2a0")
 	)
 	(wire
 		(pts
@@ -12489,7 +12509,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C42416254"
+		(property "LCSC Part #" "C2886901"
 			(at 111.76 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -13922,7 +13942,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C42416254"
+		(property "LCSC Part #" "C2886901"
 			(at 88.9 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -14115,7 +14135,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C42416254"
+		(property "LCSC Part #" "C2886901"
 			(at 134.62 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -14385,7 +14405,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C42416254"
+		(property "LCSC Part #" "C2886901"
 			(at 140.97 99.06 0)
 			(hide yes)
 			(show_name no)
@@ -15160,7 +15180,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C42416254"
+		(property "LCSC Part #" "C2886901"
 			(at 153.67 99.06 0)
 			(hide yes)
 			(show_name no)
@@ -15692,7 +15712,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C47023"
+		(property "LCSC Part #" "C506653"
 			(at 204.47 115.57 0)
 			(hide yes)
 			(show_name no)
@@ -16625,7 +16645,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C42416254"
+		(property "LCSC Part #" "C2886901"
 			(at 123.19 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -17304,6 +17324,85 @@
 		)
 	)
 	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 237.49 137.16 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "552546b9-859c-4393-9a3c-c633a972dacb")
+		(property "Reference" "TP6"
+			(at 242.57 135.8899 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" ""
+			(at 242.57 138.4299 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
+			(at 237.49 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 237.49 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 237.49 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "12f344d8-9846-42c1-b138-ee4a18a59566")
+		)
+		(instances
+			(project "longfred-v1a"
+				(path "/a5b3c979-7dae-4948-9349-006ca57a641b"
+					(reference "TP6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:C")
 		(at 73.66 213.36 270)
 		(unit 1)
@@ -17889,6 +17988,85 @@
 		)
 	)
 	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 237.49 132.08 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "5c5d72e1-6b79-401d-a91e-8282c2685cc2")
+		(property "Reference" "TP5"
+			(at 242.57 130.8099 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" ""
+			(at 242.57 133.3499 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
+			(at 237.49 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 237.49 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 237.49 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "4ea0c63f-3fc8-4a9e-8e03-379967e3e0b2")
+		)
+		(instances
+			(project "longfred-v1a"
+				(path "/a5b3c979-7dae-4948-9349-006ca57a641b"
+					(reference "TP5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 217.17 97.79 90)
 		(unit 1)
@@ -18321,7 +18499,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "EN"
+		(property "Value" "Reset"
 			(at 313.944 127 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18780,7 +18958,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C42416254"
+		(property "LCSC Part #" "C2886901"
 			(at 104.14 99.06 0)
 			(hide yes)
 			(show_name no)
@@ -19288,7 +19466,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C42416254"
+		(property "LCSC Part #" "C2886901"
 			(at 76.2 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -20023,7 +20201,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C42416254"
+		(property "LCSC Part #" "C2886901"
 			(at 166.37 99.06 0)
 			(hide yes)
 			(show_name no)
@@ -20216,7 +20394,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C42416254"
+		(property "LCSC Part #" "C2886901"
 			(at 128.27 99.06 0)
 			(hide yes)
 			(show_name no)
@@ -20396,7 +20574,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C42416254"
+		(property "LCSC Part #" "C2886901"
 			(at 64.77 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -22163,7 +22341,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C42416254"
+		(property "LCSC Part #" "C2886901"
 			(at 100.33 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -23496,7 +23674,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C42416254"
+		(property "LCSC Part #" "C2886901"
 			(at 146.05 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -24438,7 +24616,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C47023"
+		(property "LCSC Part #" "C506653"
 			(at 137.16 165.1 0)
 			(hide yes)
 			(show_name no)
@@ -24784,7 +24962,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C42416254"
+		(property "LCSC Part #" "C2886901"
 			(at 115.57 99.06 0)
 			(hide yes)
 			(show_name no)
