@@ -1192,6 +1192,251 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Connector_Generic:Conn_01x05"
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "J"
+				(at 0 7.62 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Conn_01x05"
+				(at 0 -7.62 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Generic connector, single row, 01x05, script generated (kicad-library-utils/schlib/autogen/connector/)"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "connector"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "Connector*:*_1x??_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Conn_01x05_1_1"
+				(rectangle
+					(start -1.27 6.35)
+					(end 1.27 -6.35)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(rectangle
+					(start -1.27 5.207)
+					(end 0 4.953)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 2.667)
+					(end 0 2.413)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 0.127)
+					(end 0 -0.127)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 -2.413)
+					(end 0 -2.667)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 -4.953)
+					(end 0 -5.207)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at -5.08 5.08 0)
+					(length 3.81)
+					(name "Pin_1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 2.54 0)
+					(length 3.81)
+					(name "Pin_2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 0 0)
+					(length 3.81)
+					(name "Pin_3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -2.54 0)
+					(length 3.81)
+					(name "Pin_4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -5.08 0)
+					(length 3.81)
+					(name "Pin_5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Connector_Generic:Conn_01x06"
 			(pin_names
 				(offset 1.016)
@@ -8060,6 +8305,12 @@
 		(uuid "a8ea73bc-784a-4828-bfd3-eca157d3d6c6")
 	)
 	(junction
+		(at 107.95 226.06)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ae8db1ee-55b1-4c4c-bba4-3ab3b16d8dde")
+	)
+	(junction
 		(at 48.26 40.64)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -8114,6 +8365,18 @@
 		(uuid "dc87a9a5-c786-40b2-a48e-063bf4d07f36")
 	)
 	(junction
+		(at 118.11 208.28)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "dcf8b665-87b6-4352-8b8c-cab4a1eea1e2")
+	)
+	(junction
+		(at 95.25 172.72)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e022cba8-2ce6-4caf-9b9f-d55cbdcfbf59")
+	)
+	(junction
 		(at 80.01 213.36)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -8154,6 +8417,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "f808a976-a177-45e8-92d0-3e5ee31f50ae")
+	)
+	(junction
+		(at 97.79 213.36)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "fc1e9158-5ec8-4106-99ce-036c0749b06f")
 	)
 	(junction
 		(at 327.66 207.01)
@@ -8357,6 +8626,16 @@
 	)
 	(wire
 		(pts
+			(xy 118.11 226.06) (xy 110.49 226.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "095b6476-db63-4619-809e-d9266e8d7af1")
+	)
+	(wire
+		(pts
 			(xy 289.56 262.89) (xy 293.37 262.89)
 		)
 		(stroke
@@ -8367,7 +8646,7 @@
 	)
 	(wire
 		(pts
-			(xy 92.71 172.72) (xy 124.46 172.72)
+			(xy 92.71 172.72) (xy 95.25 172.72)
 		)
 		(stroke
 			(width 0)
@@ -8757,6 +9036,16 @@
 	)
 	(wire
 		(pts
+			(xy 97.79 213.36) (xy 97.79 226.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1d51ba4e-8265-4496-8928-b7789ea9acbc")
+	)
+	(wire
+		(pts
 			(xy 99.06 208.28) (xy 90.17 208.28)
 		)
 		(stroke
@@ -8927,7 +9216,7 @@
 	)
 	(wire
 		(pts
-			(xy 175.26 228.6) (xy 175.26 218.44)
+			(xy 175.26 229.87) (xy 175.26 218.44)
 		)
 		(stroke
 			(width 0)
@@ -9187,6 +9476,16 @@
 	)
 	(wire
 		(pts
+			(xy 105.41 226.06) (xy 107.95 226.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3b5c6ba7-6213-4d80-886c-bdc3189dda4d")
+	)
+	(wire
+		(pts
 			(xy 87.63 45.72) (xy 87.63 49.53)
 		)
 		(stroke
@@ -9237,7 +9536,7 @@
 	)
 	(wire
 		(pts
-			(xy 80.01 228.6) (xy 175.26 228.6)
+			(xy 80.01 229.87) (xy 175.26 229.87)
 		)
 		(stroke
 			(width 0)
@@ -9587,6 +9886,16 @@
 	)
 	(wire
 		(pts
+			(xy 95.25 163.83) (xy 95.25 172.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5bd380de-109c-4d29-b511-d637d35dc240")
+	)
+	(wire
+		(pts
 			(xy 241.3 173.99) (xy 238.76 173.99)
 		)
 		(stroke
@@ -9794,6 +10103,16 @@
 			(type default)
 		)
 		(uuid "704b4b2c-e372-4cec-8e12-6614010b07d0")
+	)
+	(wire
+		(pts
+			(xy 118.11 208.28) (xy 118.11 226.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7161aae5-6812-45da-8b29-5930592e0e63")
 	)
 	(wire
 		(pts
@@ -10047,6 +10366,16 @@
 	)
 	(wire
 		(pts
+			(xy 95.25 172.72) (xy 124.46 172.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8a1bd642-ac78-4879-bb07-0fd37f950c0f")
+	)
+	(wire
+		(pts
 			(xy 246.38 205.74) (xy 246.38 210.82)
 		)
 		(stroke
@@ -10217,7 +10546,7 @@
 	)
 	(wire
 		(pts
-			(xy 90.17 213.36) (xy 99.06 213.36)
+			(xy 90.17 213.36) (xy 97.79 213.36)
 		)
 		(stroke
 			(width 0)
@@ -10357,6 +10686,16 @@
 	)
 	(wire
 		(pts
+			(xy 100.33 226.06) (xy 97.79 226.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a1347ee9-e18c-4d2e-be8e-ec701124c7e6")
+	)
+	(wire
+		(pts
 			(xy 276.86 255.27) (xy 276.86 251.46)
 		)
 		(stroke
@@ -10457,7 +10796,7 @@
 	)
 	(wire
 		(pts
-			(xy 80.01 213.36) (xy 80.01 228.6)
+			(xy 80.01 213.36) (xy 80.01 229.87)
 		)
 		(stroke
 			(width 0)
@@ -10684,6 +11023,16 @@
 			(type default)
 		)
 		(uuid "bb02f18f-8fee-4089-875f-1000befaaa1b")
+	)
+	(wire
+		(pts
+			(xy 87.63 227.33) (xy 102.87 227.33)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bbdc5d23-ea03-4928-8926-2cbb926bdd50")
 	)
 	(wire
 		(pts
@@ -11107,6 +11456,16 @@
 	)
 	(wire
 		(pts
+			(xy 102.87 227.33) (xy 102.87 226.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d7aec58e-731a-46fb-a178-96b635d42fd6")
+	)
+	(wire
+		(pts
 			(xy 50.8 25.4) (xy 53.34 25.4)
 		)
 		(stroke
@@ -11164,6 +11523,16 @@
 			(type default)
 		)
 		(uuid "e0d0d9ad-bbd7-4701-8a67-f4b52bcdad90")
+	)
+	(wire
+		(pts
+			(xy 97.79 213.36) (xy 99.06 213.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e17449be-8997-4489-87f6-6646b492473c")
 	)
 	(wire
 		(pts
@@ -11825,6 +12194,16 @@
 		)
 		(uuid "462e8590-282e-43ce-83c8-7e2a1446b697")
 	)
+	(label "ENC_A"
+		(at 87.63 227.33 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "463792b3-5c70-4587-9a3c-3f36deeb7a90")
+	)
 	(label "BTST"
 		(at 146.05 38.1 0)
 		(effects
@@ -12295,6 +12674,16 @@
 		)
 		(uuid "d567813d-a16a-4b02-af78-99de47808e64")
 	)
+	(label "ENC_A"
+		(at 91.44 208.28 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "d65c07be-43f4-46b0-8d7e-5efea4e12c48")
+	)
 	(label "EN"
 		(at 186.69 210.82 0)
 		(effects
@@ -12613,6 +13002,17 @@
 			)
 		)
 		(property "Wiring" "Pin2 = /BAT_CELL (J2.1, U3.13, U3.14). Pin1 = GND. Keep this cap on the charger/cell side, not behind the rocker."
+			(at 245.11 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part #" "C17024"
 			(at 245.11 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -12949,6 +13349,17 @@
 				)
 			)
 		)
+		(property "LCSC Part #" "C25757"
+			(at 228.6 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "77392d0e-65fd-4b41-a281-30e0fb1035b7")
 		)
@@ -13031,6 +13442,17 @@
 			)
 		)
 		(property "Wiring" "Pin2 = /REGN = U3.22, RT1.2, R36.2 and D2.2 anode. Pin1 = GND. Place next to U3.22."
+			(at 246.38 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part #" "C1705"
 			(at 246.38 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -13212,6 +13634,17 @@
 				)
 			)
 		)
+		(property "LCSC Part #" "C77017"
+			(at 157.48 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "fe7701e9-858d-4cb7-b8ba-fab476f5b3a7")
 		)
@@ -13294,6 +13727,17 @@
 			)
 		)
 		(property "Wiring" "Pin2 = /ENC_SW_MCU (R35.2, U1.6 GPIO0). Pin1 = GND. MCU side of R35."
+			(at 129.54 203.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part #" "C15195"
 			(at 129.54 203.2 0)
 			(hide yes)
 			(show_name no)
@@ -14056,6 +14500,17 @@
 				)
 			)
 		)
+		(property "LCSC Part #" "C29277"
+			(at 171.45 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "ae425eb6-f0be-47e6-b21a-d8fb7d098bb7")
 		)
@@ -14326,6 +14781,17 @@
 				)
 			)
 		)
+		(property "LCSC Part #" "C17168"
+			(at 273.05 238.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "314e1002-5ce1-4e87-9d82-a18c28bade2f")
 		)
@@ -14509,6 +14975,17 @@
 			)
 		)
 		(property "Wiring" "Pin5 VBUS = /VBUS. Pin2 GND. Pins 1 and 6 I/O1 = /USB_DN (J1 D-). Pins 3 and 4 I/O2 = /USB_DP (J1 D+). Then R4/R3 toward the MCU."
+			(at 182.88 25.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part #" "C7519"
 			(at 182.88 25.4 0)
 			(hide yes)
 			(show_name no)
@@ -14933,6 +15410,17 @@
 				)
 			)
 		)
+		(property "LCSC Part #" "C25879"
+			(at 152.4 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "e90d56e5-6723-41b6-b068-68b6f07eba18")
 		)
@@ -15013,6 +15501,17 @@
 			)
 		)
 		(property "Wiring" "Pin2 = /BAT_CELL = J2.1, U3.13, U3.14 and C3.2. Pin1 = /VBAT_ADC = R8.2, C13.2 and U1.10 GPIO4. Do not connect this resistor to /SYS."
+			(at 238.76 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part #" "C5101"
 			(at 238.76 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -15370,6 +15869,17 @@
 				)
 			)
 		)
+		(property "LCSC Part #" "C25905"
+			(at 105.41 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "79c25596-e316-411f-a595-ce1a7e0ed567")
 		)
@@ -15450,6 +15960,17 @@
 			)
 		)
 		(property "Wiring" "Pin1 = pack + = /BAT_CELL to U3.13 and U3.14 BAT and to C3. Pin2 = pack − = GND. Pin3 = pack NTC (T) = /BAT_NTC to U3.11 TS, RT1.1 and RT2.2. Confirm pin order on the Ropla drawing before first plug-in."
+			(at 256.54 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part #" "C293630"
 			(at 256.54 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -15545,6 +16066,17 @@
 			)
 		)
 		(property "Wiring" "Pin2 = /ENC_A_MCU (R33.2, U1.7 GPIO1). Pin1 = GND. MCU side of R33."
+			(at 73.66 208.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part #" "C15195"
 			(at 73.66 208.28 0)
 			(hide yes)
 			(show_name no)
@@ -15904,6 +16436,17 @@
 				)
 			)
 		)
+		(property "LCSC Part #" "C29277"
+			(at 107.95 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "cf83865f-5dbf-421a-b5b1-5212b3fe69ad")
 		)
@@ -15984,6 +16527,17 @@
 			)
 		)
 		(property "Wiring" "Pin1 = /CHG_INT = U3.7 nINT and U1.16 GPIO10. Pin2 = +3V3."
+			(at 181.61 238.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part #" "C25744"
 			(at 181.61 238.76 0)
 			(hide yes)
 			(show_name no)
@@ -16317,6 +16871,17 @@
 				)
 			)
 		)
+		(property "LCSC Part #" "C25744"
+			(at 87.63 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "8f658673-8232-44e3-8718-59a74051902e")
 		)
@@ -16556,6 +17121,17 @@
 			)
 		)
 		(property "Wiring" "Pin2 = +3V3 at U2.8 VCC. Pin1 = GND."
+			(at 327.66 200.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part #" "C1525"
 			(at 327.66 200.66 0)
 			(hide yes)
 			(show_name no)
@@ -16836,6 +17412,17 @@
 				)
 			)
 		)
+		(property "LCSC Part #" "C17168"
+			(at 292.1 236.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "55f524e2-b3c4-41d1-955d-73e60f1ad035")
 		)
@@ -17098,6 +17685,17 @@
 				)
 			)
 		)
+		(property "LCSC Part #" "C255942"
+			(at 281.94 262.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "8e365c10-1b4f-4c21-801e-f5b6053f97e5")
 		)
@@ -17184,6 +17782,17 @@
 			)
 		)
 		(property "Wiring" "Pin1 GND. Pin2 +3V3. Pin3 /I2C_SCL (U1.13, U3.5, U5.12, U6.12, OLED SCL). Pin4 /I2C_SDA (U1.12, U3.6, U5.13, U6.13, OLED SDA). Pin5 /EPD_SCK U1.32. Pin6 /EPD_MOSI U1.31. Pin7 /EPD_CS U1.33. Pin8 /EPD_DC U1.34. Pin9 /EPD_RST U1.35. Pin10 /EPD_BUSY U1.36."
+			(at 377.19 171.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part #" "C492409"
 			(at 377.19 171.45 0)
 			(hide yes)
 			(show_name no)
@@ -17298,6 +17907,17 @@
 			)
 		)
 		(property "Wiring" "Pin1 = /VBUS = J1 VBUS pins and D1.5. Pin2 = /VBUS_FILT = U3.1, U3.24, C1.2, C2.2."
+			(at 57.15 25.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part #" "C44361"
 			(at 57.15 25.4 0)
 			(hide yes)
 			(show_name no)
@@ -17479,6 +18099,17 @@
 				)
 			)
 		)
+		(property "LCSC Part #" "C15195"
+			(at 73.66 213.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "c33a1a24-a72d-49da-98ad-23e12d6e18f9")
 		)
@@ -17559,6 +18190,17 @@
 			)
 		)
 		(property "Wiring" "Pin1 = /XTAL_P (Y1.3, C8). Pin2 = /XTAL_P_MCU to U1.39 XTAL_P."
+			(at 297.18 261.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part #" "C74301"
 			(at 297.18 261.62 0)
 			(hide yes)
 			(show_name no)
@@ -17883,6 +18525,17 @@
 			)
 		)
 		(property "Wiring" "Pin1 = /MCP_INTA (U5.20, U1.17 GPIO11). Pin2 = +3V3. INTA is open-drain."
+			(at 231.14 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part #" "C25744"
 			(at 231.14 120.65 0)
 			(hide yes)
 			(show_name no)
@@ -18220,6 +18873,17 @@
 				)
 			)
 		)
+		(property "LCSC Part #" "C179171"
+			(at 327.66 223.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "4"
 			(uuid "2a563c5b-8baa-4357-adad-7358876c0bda")
 		)
@@ -18317,7 +18981,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" ""
+		(property "LCSC Part #" "C3020560"
 			(at 33.02 40.64 0)
 			(hide yes)
 			(show_name no)
@@ -18553,6 +19217,17 @@
 				)
 			)
 		)
+		(property "LCSC Part #" "C2886901"
+			(at 312.42 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "c0f5d1aa-f695-4312-b8f7-fcc7bb48d262")
 		)
@@ -18712,6 +19387,17 @@
 			)
 		)
 		(property "Wiring" "Pin2 = /BAT_NTC = U3.11, J2.3, RT1.1. Pin1 = GND."
+			(at 237.49 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part #" "C144038"
 			(at 237.49 60.96 0)
 			(hide yes)
 			(show_name no)
@@ -19230,6 +19916,17 @@
 				)
 			)
 		)
+		(property "LCSC Part #" "C1547"
+			(at 289.56 266.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "a368b028-c4bf-4448-a53b-4aeeefa847e4")
 		)
@@ -19580,6 +20277,17 @@
 				)
 			)
 		)
+		(property "LCSC Part #" "C29266"
+			(at 261.62 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "18d79d85-9336-49be-a066-18753a435c6d")
 		)
@@ -19660,6 +20368,17 @@
 			)
 		)
 		(property "Wiring" "Pin1 = /BOOT (U1.15 GPIO9, TP3). Pin2 = +3V3."
+			(at 148.59 247.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part #" "C25744"
 			(at 148.59 247.65 0)
 			(hide yes)
 			(show_name no)
@@ -19760,6 +20479,17 @@
 				)
 			)
 		)
+		(property "LCSC Part #" "C25741"
+			(at 104.14 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "88911d9c-73ad-4bf2-94ab-8e2fefb9ed52")
 		)
@@ -19850,6 +20580,17 @@
 				)
 			)
 		)
+		(property "LCSC Part #" "C25076"
+			(at 86.36 213.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "544c5a6d-71a5-49ad-8dcf-ecedeb768466")
 		)
@@ -19930,6 +20671,17 @@
 			)
 		)
 		(property "Wiring" "Pin1 = U1.20 SPICS0. Pin2 = /FLASH_CS to U2.1 /CS."
+			(at 279.4 215.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part #" "C17168"
 			(at 279.4 215.9 0)
 			(hide yes)
 			(show_name no)
@@ -20032,6 +20784,17 @@
 				)
 			)
 		)
+		(property "LCSC Part #" "C1547"
+			(at 273.05 266.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "d91b5d17-01c9-4c68-825e-55dd6ade54c6")
 		)
@@ -20112,6 +20875,17 @@
 			)
 		)
 		(property "Wiring" "Pin1 = /USB_DP (J1 D+, D1 pins 3/4). Pin2 = /USB_DP_MCU to U1.19 USB_D+."
+			(at 57.15 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part #" "C25092"
 			(at 57.15 49.53 0)
 			(hide yes)
 			(show_name no)
@@ -20305,6 +21079,17 @@
 			)
 		)
 		(property "Wiring" "Pin2 = /VBAT_ADC. Pin1 = GND."
+			(at 228.6 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part #" "C1525"
 			(at 228.6 35.56 0)
 			(hide yes)
 			(show_name no)
@@ -20863,6 +21648,17 @@
 				)
 			)
 		)
+		(property "LCSC Part #" "C189893"
+			(at 205.74 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "11db3ae5-3b01-445d-bc93-292cf90616ba")
 		)
@@ -20943,6 +21739,17 @@
 			)
 		)
 		(property "Wiring" "Pin1 = U1.26 SPID. Pin2 = /FLASH_D to U2.5 DI/IO0."
+			(at 293.37 220.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part #" "C17168"
 			(at 293.37 220.98 0)
 			(hide yes)
 			(show_name no)
@@ -21124,6 +21931,17 @@
 				)
 			)
 		)
+		(property "LCSC Part #" "C1525"
+			(at 231.14 179.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "928f5b10-8a42-4702-95dd-bbe7e96c83af")
 		)
@@ -21282,6 +22100,17 @@
 			)
 		)
 		(property "Wiring" "Pin2 = J1.B5 CC2 and R41.1. Pin1 = GND."
+			(at 92.71 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part #" "C25905"
 			(at 92.71 41.91 0)
 			(hide yes)
 			(show_name no)
@@ -21541,6 +22370,17 @@
 				)
 			)
 		)
+		(property "LCSC Part #" "C24123"
+			(at 205.74 46.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "a070271a-d9ee-4a01-a6f4-94806026b4e9")
 		)
@@ -21702,6 +22542,17 @@
 			)
 		)
 		(property "Wiring" "Pin2 = +3V3 next to U1.37 VDDA1 and U1.40 VDDA2. Pin1 = GND."
+			(at 250.19 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part #" "C1525"
 			(at 250.19 180.34 0)
 			(hide yes)
 			(show_name no)
@@ -22019,6 +22870,95 @@
 			(project "longfred-v1a"
 				(path "/a5b3c979-7dae-4948-9349-006ca57a641b"
 					(reference "U1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_01x05")
+		(at 105.41 220.98 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "a0c74a5f-1b5a-42d4-a566-75e6fc30386f")
+		(property "Reference" "J7"
+			(at 105.41 217.678 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Conn_01x05"
+			(at 92.456 220.98 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "PinHeader_1x05_P2.54mm_Vertical"
+			(at 105.41 220.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 105.41 220.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x05, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 105.41 220.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "5"
+			(uuid "3de6a114-e868-4557-b18a-26d31a17d9b3")
+		)
+		(pin "2"
+			(uuid "5975dc74-d9ad-4115-856f-0d6a98789fd3")
+		)
+		(pin "3"
+			(uuid "6d8c6c0c-a849-4e13-a340-1ec3a959d94c")
+		)
+		(pin "4"
+			(uuid "edc1a5f9-491a-44e4-a8c2-8499deab92fb")
+		)
+		(pin "1"
+			(uuid "d68166fc-d143-473b-90c2-96b417b70189")
+		)
+		(instances
+			(project "longfred-v1a"
+				(path "/a5b3c979-7dae-4948-9349-006ca57a641b"
+					(reference "J7")
 					(unit 1)
 				)
 			)
@@ -22843,6 +23783,17 @@
 				)
 			)
 		)
+		(property "LCSC Part #" "C25092"
+			(at 58.42 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "4ae822fe-e3be-4e66-b23d-d52c44f92ddf")
 		)
@@ -22923,6 +23874,17 @@
 			)
 		)
 		(property "Wiring" "Pin1 = /ENC_A (SW15.A). Pin2 = /ENC_A_MCU (U1.7 GPIO1, C18)."
+			(at 86.36 208.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part #" "C25076"
 			(at 86.36 208.28 0)
 			(hide yes)
 			(show_name no)
@@ -23177,6 +24139,17 @@
 				)
 			)
 		)
+		(property "LCSC Part #" "C25744"
+			(at 99.06 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "736fdc4c-09b0-4eee-99ff-2299914f8841")
 		)
@@ -23336,6 +24309,17 @@
 			)
 		)
 		(property "Wiring" "Pin1 = /FLASH_HD (R26.2, U2.7). Pin2 = +3V3."
+			(at 295.91 241.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part #" "C25744"
 			(at 295.91 241.3 0)
 			(hide yes)
 			(show_name no)
@@ -23507,6 +24491,17 @@
 			)
 		)
 		(property "Wiring" "Pin2 = /VBUS_FILT = FB1.2, U3.1 VAC, U3.24 VBUS, C2.2. Pin1 = GND."
+			(at 71.12 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part #" "C1525"
 			(at 71.12 26.67 0)
 			(hide yes)
 			(show_name no)
@@ -23788,6 +24783,17 @@
 				)
 			)
 		)
+		(property "LCSC Part #" "C1525"
+			(at 321.31 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "0c13755a-0fc8-4649-8ed2-b8d9b9138ab5")
 		)
@@ -23868,6 +24874,17 @@
 			)
 		)
 		(property "Wiring" "Pin1 = /I2C_SDA = U1.12 GPIO6, U3.6 SDA, U5.13, U6.13, J5.4. Pin2 = +3V3."
+			(at 77.47 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part #" "C25879"
 			(at 77.47 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -24280,6 +25297,17 @@
 				)
 			)
 		)
+		(property "LCSC Part #" "C25076"
+			(at 121.92 208.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "fbaafc0c-762b-44f8-a65a-eb3c42cf086a")
 		)
@@ -24370,6 +25398,17 @@
 				)
 			)
 		)
+		(property "LCSC Part #" "C74339"
+			(at 160.02 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "c1dc3c73-b083-4697-a49b-0b7111a1c20d")
 		)
@@ -24450,6 +25489,17 @@
 			)
 		)
 		(property "Wiring" "Pin1 = /SW = U3.19, U3.20 and C24.1. Pin2 = /SYS = U3.15, U3.16, C22.2 and J3.1. Not R7. Place pin1 right against the SW pins. I_sat >= 3 A."
+			(at 162.56 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part #" "C97029"
 			(at 162.56 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -24806,6 +25856,17 @@
 				)
 			)
 		)
+		(property "LCSC Part #" "C25744"
+			(at 331.47 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "d92883cb-5ed0-4aea-968d-7d8c5b27a735")
 		)
@@ -25152,6 +26213,17 @@
 				)
 			)
 		)
+		(property "LCSC Part #" "C2858290"
+			(at 95.25 182.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "6"
 			(uuid "730e17db-0189-4071-880c-f6f53244f3b8")
 		)
@@ -25246,6 +26318,17 @@
 			)
 		)
 		(property "Wiring" "Pin2 = +3V3 at U1.28 VDDPST2. Pin1 = GND."
+			(at 241.3 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part #" "C1525"
 			(at 241.3 157.48 0)
 			(hide yes)
 			(show_name no)
@@ -25657,6 +26740,17 @@
 				)
 			)
 		)
+		(property "LCSC Part #" "C17168"
+			(at 279.4 226.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "e4baa5ea-59a4-4c3e-b648-a440de9cf80b")
 		)
@@ -25825,6 +26919,17 @@
 				)
 			)
 		)
+		(property "LCSC Part #" "C25744"
+			(at 154.94 236.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "96f6ffe6-1f39-4993-8e7b-167b4d376fb9")
 		)
@@ -25835,6 +26940,83 @@
 			(project "longfred-v1a"
 				(path "/a5b3c979-7dae-4948-9349-006ca57a641b"
 					(reference "R32")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 107.95 226.06 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "f011faf3-90ae-4638-869c-0bd7887ee416")
+		(property "Reference" "#PWR074"
+			(at 107.95 232.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 111.506 228.092 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 107.95 226.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 107.95 226.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 107.95 226.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "627ae551-4687-4ba8-8952-c7057b4418fb")
+		)
+		(instances
+			(project "longfred-v1a"
+				(path "/a5b3c979-7dae-4948-9349-006ca57a641b"
+					(reference "#PWR074")
 					(unit 1)
 				)
 			)
@@ -25994,6 +27176,17 @@
 				)
 			)
 		)
+		(property "LCSC Part #" "C25879"
+			(at 77.47 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "67233b2c-7c32-4573-b16d-84a4e41b4cd2")
 		)
@@ -26074,6 +27267,17 @@
 			)
 		)
 		(property "Wiring" "Pin1 = /MCP_RST (U5.18 and U6.18). Pin2 = +3V3."
+			(at 270.51 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part #" "C25744"
 			(at 270.51 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -26166,6 +27370,17 @@
 			)
 		)
 		(property "Wiring" "Pin2 = /VBUS_FILT (FB1.2, U3.24 VBUS, U3.1 VAC, C1.2). Pin1 = GND. Place next to U3.24."
+			(at 85.09 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part #" "C5673"
 			(at 85.09 26.67 0)
 			(hide yes)
 			(show_name no)
@@ -26425,6 +27640,17 @@
 				)
 			)
 		)
+		(property "LCSC Part #" "C17024"
+			(at 220.98 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "8dcf5cb2-69a0-4dc4-a44a-86d41fb65476")
 		)
@@ -26451,7 +27677,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f9711922-8ae7-478d-bdf2-dffbc393d3d0")
-		(property "Reference" "SW16"
+		(property "Reference" "J8"
 			(at 87.63 176.53 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26471,7 +27697,7 @@
 				)
 			)
 		)
-		(property "Footprint" "longfred:SW_MTS-102"
+		(property "Footprint" "PinHeader_1x03_P2.54mm_Vertical"
 			(at 87.63 172.72 0)
 			(hide yes)
 			(show_name no)
@@ -26538,7 +27764,7 @@
 		(instances
 			(project "longfred-v1a"
 				(path "/a5b3c979-7dae-4948-9349-006ca57a641b"
-					(reference "SW16")
+					(reference "J8")
 					(unit 1)
 				)
 			)
@@ -26609,6 +27835,17 @@
 			)
 		)
 		(property "Wiring" "Pin2 = /REGN = U3.22 and C23.2. Pin1 = /BAT_NTC = U3.11 TS, J2.3 and RT2.2."
+			(at 242.57 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part #" "C270572"
 			(at 242.57 60.96 0)
 			(hide yes)
 			(show_name no)
@@ -26985,6 +28222,17 @@
 				)
 			)
 		)
+		(property "LCSC Part #" "C17168"
+			(at 279.4 223.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "49bb2e7a-ac25-4176-9012-3581d65bd97b")
 		)
@@ -27065,6 +28313,17 @@
 			)
 		)
 		(property "Wiring" "Pin1 = /SW_ESTOP = SW12 (the non-GND pin), U5.5 GPB4 and U1.27 GPIO15. Pin2 = +3V3."
+			(at 170.18 252.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part #" "C25744"
 			(at 170.18 252.73 0)
 			(hide yes)
 			(show_name no)
