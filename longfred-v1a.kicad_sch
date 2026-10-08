@@ -8119,6 +8119,12 @@
 		(uuid "3fc1afa9-1320-438d-9ee3-55ebd3219928")
 	)
 	(junction
+		(at 180.34 46.99)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "3fec30ae-a5a4-4232-b30c-0ee95c58434c")
+	)
+	(junction
 		(at 295.91 228.6)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -8369,12 +8375,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "dcf8b665-87b6-4352-8b8c-cab4a1eea1e2")
-	)
-	(junction
-		(at 95.25 172.72)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "e022cba8-2ce6-4caf-9b9f-d55cbdcfbf59")
 	)
 	(junction
 		(at 80.01 213.36)
@@ -8646,7 +8646,7 @@
 	)
 	(wire
 		(pts
-			(xy 92.71 172.72) (xy 95.25 172.72)
+			(xy 92.71 172.72) (xy 124.46 172.72)
 		)
 		(stroke
 			(width 0)
@@ -9073,6 +9073,16 @@
 			(type default)
 		)
 		(uuid "20a01672-5c6a-4dc8-9ab4-87b060a25e6e")
+	)
+	(wire
+		(pts
+			(xy 180.34 46.99) (xy 196.85 46.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "21051d83-40d5-41b9-aba9-f11dd551b8ba")
 	)
 	(wire
 		(pts
@@ -9886,16 +9896,6 @@
 	)
 	(wire
 		(pts
-			(xy 95.25 163.83) (xy 95.25 172.72)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5bd380de-109c-4d29-b511-d637d35dc240")
-	)
-	(wire
-		(pts
 			(xy 241.3 173.99) (xy 238.76 173.99)
 		)
 		(stroke
@@ -10366,16 +10366,6 @@
 	)
 	(wire
 		(pts
-			(xy 95.25 172.72) (xy 124.46 172.72)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8a1bd642-ac78-4879-bb07-0fd37f950c0f")
-	)
-	(wire
-		(pts
 			(xy 246.38 205.74) (xy 246.38 210.82)
 		)
 		(stroke
@@ -10456,7 +10446,7 @@
 	)
 	(wire
 		(pts
-			(xy 171.45 46.99) (xy 196.85 46.99)
+			(xy 171.45 46.99) (xy 180.34 46.99)
 		)
 		(stroke
 			(width 0)
@@ -14084,9 +14074,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "17b35898-7bed-42e2-b1b6-7e41861c50e2")
 		(property "Reference" "TP1"
@@ -15033,7 +15023,6 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "223caabd-01e5-4605-b419-3fe11aeaf62a")
 		(property "Reference" "#PWR017"
 			(at 182.88 39.37 0)
@@ -15047,7 +15036,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 182.88 38.1 0)
+			(at 186.944 34.544 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15330,6 +15319,83 @@
 			(project "longfred-v1a"
 				(path "/a5b3c979-7dae-4948-9349-006ca57a641b"
 					(reference "#PWR056")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 180.34 39.37 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "2ae868d9-48b1-4175-aa45-576d57bd8424")
+		(property "Reference" "#PWR075"
+			(at 180.34 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 180.34 35.814 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 180.34 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 180.34 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 180.34 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "cc81aa93-c863-4907-8e35-f89e17d8b490")
+		)
+		(instances
+			(project "longfred-v1a"
+				(path "/a5b3c979-7dae-4948-9349-006ca57a641b"
+					(reference "#PWR075")
 					(unit 1)
 				)
 			)
@@ -16175,6 +16241,109 @@
 			(project "longfred-v1a"
 				(path "/a5b3c979-7dae-4948-9349-006ca57a641b"
 					(reference "#PWR040")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 180.34 43.18 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "381467de-b892-498d-81d2-64252e63c16d")
+		(property "Reference" "C25"
+			(at 180.975 40.64 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "22uF"
+			(at 180.975 45.72 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+			(at 180.34 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 180.34 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "C_SYS 22uF bulk on charger SYS; GND of this cap next to U3 GND, no vias in that loop"
+			(at 180.34 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Wiring" "Pin2 = /SYS = L4.2, U3.15, U3.16 and J3.1. Pin1 = GND next to U3 GND and C21 GND. R7 is not on this net."
+			(at 180.34 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part #" "C29277"
+			(at 180.34 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "0f3cb167-9d46-4c1c-8979-a2871ab31c0c")
+		)
+		(pin "2"
+			(uuid "abfe07bb-c173-4031-bf4e-db92508717b6")
+		)
+		(instances
+			(project "longfred-v1a"
+				(path "/a5b3c979-7dae-4948-9349-006ca57a641b"
+					(reference "C25")
 					(unit 1)
 				)
 			)
@@ -17949,9 +18118,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "552546b9-859c-4393-9a3c-c633a972dacb")
@@ -18646,9 +18815,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "5c5d72e1-6b79-401d-a91e-8282c2685cc2")
@@ -19073,7 +19242,6 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "62f2fcfc-3e56-4801-bc04-8ac31001fb7c")
 		(property "Reference" "#PWR035"
 			(at 171.45 33.02 0)
@@ -19087,7 +19255,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 171.45 34.29 0)
+			(at 171.45 35.814 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -19861,7 +20029,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "12pF"
+		(property "Value" "15pF"
 			(at 290.195 269.24 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19916,7 +20084,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C1547"
+		(property "LCSC Part #" "C1548"
 			(at 289.56 266.7 0)
 			(hide yes)
 			(show_name no)
@@ -20729,7 +20897,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "12pF"
+		(property "Value" "15pF"
 			(at 273.685 269.24 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20784,7 +20952,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C1547"
+		(property "LCSC Part #" "C1548"
 			(at 273.05 266.7 0)
 			(hide yes)
 			(show_name no)
@@ -22907,7 +23075,7 @@
 				)
 			)
 		)
-		(property "Footprint" "PinHeader_1x05_P2.54mm_Vertical"
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x05_P2.54mm_Vertical"
 			(at 105.41 220.98 0)
 			(hide yes)
 			(show_name no)
@@ -22970,9 +23138,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "a18a6c1f-eb4e-4e76-85fa-231bc9010d62")
 		(property "Reference" "TP3"
@@ -23057,9 +23225,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "a60736e7-9c49-47f5-8a95-c7709c380ac4")
 		(property "Reference" "TP2"
@@ -27697,7 +27865,7 @@
 				)
 			)
 		)
-		(property "Footprint" "PinHeader_1x03_P2.54mm_Vertical"
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical"
 			(at 87.63 172.72 0)
 			(hide yes)
 			(show_name no)
@@ -27987,9 +28155,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "fcb4a3da-5a2a-42f6-a9ea-65004344030d")
 		(property "Reference" "TP4"

@@ -285,7 +285,12 @@
     "equivalence_files": []
   },
   "erc": {
-    "erc_exclusions": [],
+    "erc_exclusions": [
+      [
+        "lib_symbol_mismatch|1308100|533400|4e5d2704-31da-473b-93c7-9e5e85360c4f|00000000-0000-0000-0000-000000000000|||",
+        "Fixed overlapping pads"
+      ]
+    ],
     "meta": {
       "version": 0
     },
@@ -778,7 +783,7 @@
         "uuid": "a5b3c979-7dae-4948-9349-006ca57a641b"
       }
     ],
-    "used_designators": "#PWR1-75,SW1-16,U1,U3-6,J1,J4-8,C9,C14-16,#FLG1,L1,L3,R22,TP5-6",
+    "used_designators": "#PWR1-75,SW1-16,U1,U3-6,J1,J4-8,C9,C14-16,C25,#FLG1,L1,L3,R22,TP5-6",
     "variants": []
   },
   "sheets": [
