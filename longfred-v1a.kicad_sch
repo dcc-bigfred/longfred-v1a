@@ -8435,10 +8435,6 @@
 		(uuid "17e660ea-3d7c-4f5a-bef8-ba8a8c468929")
 	)
 	(no_connect
-		(at 149.86 170.18)
-		(uuid "2e15d3b1-e333-415c-8c17-be3b3055193b")
-	)
-	(no_connect
 		(at 124.46 160.02)
 		(uuid "3009530c-2dca-41e2-9464-b31c5e5cf73e")
 	)
@@ -11076,6 +11072,16 @@
 	)
 	(wire
 		(pts
+			(xy 149.86 170.18) (xy 160.02 170.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bf1bfae6-dc0a-45c3-9998-ee3a2d54b160")
+	)
+	(wire
+		(pts
 			(xy 182.88 49.53) (xy 187.96 49.53)
 		)
 		(stroke
@@ -12293,6 +12299,16 @@
 			(justify left bottom)
 		)
 		(uuid "6604fa19-ba18-41a6-903e-9a6fd80eb544")
+	)
+	(label "MCP_INTA"
+		(at 160.02 170.18 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "67e626ee-f3a6-406a-b3b4-85b6ed3f4030")
 	)
 	(label "JOY_D"
 		(at 102.87 182.88 0)
@@ -24896,7 +24912,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100nF"
+		(property "Value" "1uF"
 			(at 321.945 128.27 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24951,7 +24967,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C1525"
+		(property "LCSC Part #" "C52923"
 			(at 321.31 125.73 0)
 			(hide yes)
 			(show_name no)
