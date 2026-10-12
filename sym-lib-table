@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 7)
+
+  (lib (name "longfred") (type "KiCad") (uri "${KIPRJMOD}/longfred.kicad_sym") (options "") (descr "")))
