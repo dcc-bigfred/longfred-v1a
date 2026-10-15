@@ -104,4 +104,8 @@
 		(uuid "b57ebaf5-a71e-4bdc-8661-a346662fa469")
 	)
 	(embedded_fonts no)
+	(model "${KIPRJMOD}/3dmodels/SW_MTS-102.step"
+    (offset (xyz 0 0 0))
+    (scale (xyz 1 1 1))
+    (rotate (xyz 0 0 0)))
 )

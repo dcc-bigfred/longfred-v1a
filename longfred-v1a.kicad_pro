@@ -783,7 +783,7 @@
         "uuid": "a5b3c979-7dae-4948-9349-006ca57a641b"
       }
     ],
-    "used_designators": "#PWR1-77,SW1-16,U1,U3-6,J1,J4-9,C9,C14-16,C25,#FLG1,L1,L3,R22,TP5-6",
+    "used_designators": "RT1-2,TP1-6,R1-32,JP1-4,#FLG1-3,C1-35,J1-10,D1-2,U1-6,SW1-16,Y1,#PWR1-89,L1-4,FB1",
     "variants": []
   },
   "sheets": [
@@ -794,6 +794,10 @@
     [
       "d568e950-120f-4627-9d2c-61daf4f12ae7",
       "rf"
+    ],
+    [
+      "e9ffd193-c5a2-4e31-9f64-74b0d43cfbd5",
+      "oled"
     ]
   ],
   "text_variables": {},
