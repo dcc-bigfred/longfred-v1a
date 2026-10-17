@@ -6182,7 +6182,7 @@
 		(in_bom no)
 		(on_board yes)
 		(in_pos_files no)
-		(dnp yes)
+		(dnp no)
 		(uuid "e7242e0e-8cae-4e6c-93bc-865f2d08c6e4")
 		(property "Reference" "J9"
 			(at 301.752 138.43 90)

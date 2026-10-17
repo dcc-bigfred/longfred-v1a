@@ -9132,6 +9132,16 @@
 	)
 	(wire
 		(pts
+			(xy 383.54 90.17) (xy 387.35 90.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4048d75b-fb68-4b5e-82a0-4b59efe8a024")
+	)
+	(wire
+		(pts
 			(xy 80.01 229.87) (xy 175.26 229.87)
 		)
 		(stroke
@@ -10062,6 +10072,16 @@
 	)
 	(wire
 		(pts
+			(xy 383.54 85.09) (xy 387.35 85.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8e1672cc-7736-42d4-b793-7f8b42ad76b5")
+	)
+	(wire
+		(pts
 			(xy 93.98 66.04) (xy 100.33 66.04)
 		)
 		(stroke
@@ -10809,6 +10829,16 @@
 			(type default)
 		)
 		(uuid "c6900253-57ca-47bb-89ba-39c0e85cb3c7")
+	)
+	(wire
+		(pts
+			(xy 383.54 87.63) (xy 387.35 87.63)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c69a1c63-240d-426a-a8ed-7b905820113f")
 	)
 	(wire
 		(pts
@@ -11680,6 +11710,26 @@
 		)
 		(uuid "13904a1d-4da5-481c-9a95-276283bba659")
 	)
+	(label "STAT"
+		(at 143.51 50.8 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "1532aa69-f985-4922-8ae7-0607da1edc3f")
+	)
+	(label "STAT"
+		(at 387.35 87.63 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "1581a3d0-96f4-44b2-b1fb-fdd8cf334e32")
+	)
 	(label "I2C_SDA"
 		(at 186.69 228.6 0)
 		(effects
@@ -11959,6 +12009,16 @@
 			(justify left bottom)
 		)
 		(uuid "7050f667-66f5-47a5-884a-4f3538b0c238")
+	)
+	(label "REGN"
+		(at 387.35 85.09 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "710e1324-c5e0-4ef1-8b1b-67ffd1ea743f")
 	)
 	(label "EPD_CS"
 		(at 383.54 163.83 0)
@@ -17415,6 +17475,85 @@
 			(project "longfred-v1a"
 				(path "/a5b3c979-7dae-4948-9349-006ca57a641b"
 					(reference "R26")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 387.35 90.17 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "4e29dd39-7599-4e28-bad0-5e4ba5454f3b")
+		(property "Reference" "#PWR079"
+			(at 393.7 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 391.16 90.1699 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 387.35 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 387.35 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 387.35 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "58421160-b354-428e-93e2-68a595014da4")
+		)
+		(instances
+			(project "longfred-v1a"
+				(path "/a5b3c979-7dae-4948-9349-006ca57a641b"
+					(reference "#PWR079")
 					(unit 1)
 				)
 			)
@@ -28617,6 +28756,82 @@
 			(project "longfred-v1a"
 				(path "/a5b3c979-7dae-4948-9349-006ca57a641b"
 					(page "3")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 344.17 82.55)
+		(size 39.37 13.97)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "f3bf7da3-305c-4503-b456-8efedf6a16bf")
+		(property "Sheetname" "charging-led"
+			(at 344.17 81.8384 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "charging-led.kicad_sch"
+			(at 344.17 97.1046 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "REGN" input
+			(at 383.54 85.09 0)
+			(uuid "3435d752-c4da-4019-86b5-518ea516fbe6")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "STAT" bidirectional
+			(at 383.54 87.63 0)
+			(uuid "d04184e0-4165-41d8-8a32-4fbba7a6b737")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "GND" passive
+			(at 383.54 90.17 0)
+			(uuid "791700fd-fccd-4eee-9e09-6dd800a589ab")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "longfred-v1a"
+				(path "/a5b3c979-7dae-4948-9349-006ca57a641b"
+					(page "4")
 				)
 			)
 		)

@@ -798,6 +798,10 @@
     [
       "e9ffd193-c5a2-4e31-9f64-74b0d43cfbd5",
       "oled"
+    ],
+    [
+      "f3bf7da3-305c-4503-b456-8efedf6a16bf",
+      "charging-led"
     ]
   ],
   "text_variables": {},
