@@ -18934,7 +18934,7 @@
 				)
 			)
 		)
-		(property "Value" "USB_C"
+		(property "Value" "USB4105-GF-A-120"
 			(at 33.02 44.45 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18966,7 +18966,7 @@
 				)
 			)
 		)
-		(property "Description" "GCT USB4105 top-mount on F.Cu (electronics), opposite the B.Cu button face. Mating face flush with the left board edge. Do not flip to B.Cu."
+		(property "Description" "GCT USB4105-GF-A-120 (C5184243), shell stake 1.20 mm. Top-mount on F.Cu, mating face flush with the left board edge. Same land pattern and 3D model as USB4105-xx-A. Do not flip to B.Cu."
 			(at 33.02 40.64 0)
 			(hide yes)
 			(show_name no)
@@ -18977,7 +18977,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C3020560"
+		(property "LCSC Part #" "C5184243"
 			(at 33.02 40.64 0)
 			(hide yes)
 			(show_name no)
@@ -21396,9 +21396,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "89018d9b-b4f6-4804-b302-5ce0674f8852")
 		(property "Reference" "SW15"
@@ -28091,7 +28091,7 @@
 				)
 			)
 		)
-		(property "Value" "NCP167BMX330"
+		(property "Value" "NCV8177BMX330TCG"
 			(at 186.69 63.5 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28112,7 +28112,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.onsemi.com/pdf/datasheet/ncv8177-d.pdf"
 			(at 190.5 63.5 0)
 			(hide yes)
 			(show_name no)
@@ -28123,7 +28123,7 @@
 				)
 			)
 		)
-		(property "Description" "NCP167BMX330 LDO 3.3V 700mA XDFN4; EN tied to IN; theta_JA=198C/W"
+		(property "Description" "NCV8177BMX330TCG LDO 3.3V 500mA XDFN4; EN tied to IN; no discharge; theta_JA=223C/W"
 			(at 190.5 63.5 0)
 			(hide yes)
 			(show_name no)
@@ -28134,7 +28134,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C892227"
+		(property "LCSC Part #" "C604053"
 			(at 190.5 63.5 0)
 			(hide yes)
 			(show_name no)

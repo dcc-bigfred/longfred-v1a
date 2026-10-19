@@ -1059,16 +1059,6 @@
 	)
 	(wire
 		(pts
-			(xy 185.42 130.81) (xy 185.42 104.14)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "61a72d96-1664-4cbd-b218-f81487e48856")
-	)
-	(wire
-		(pts
 			(xy 104.14 86.36) (xy 55.88 86.36)
 		)
 		(stroke
@@ -1179,16 +1169,6 @@
 	)
 	(wire
 		(pts
-			(xy 139.7 130.81) (xy 185.42 130.81)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a6e95f98-2462-4be2-b6d8-33b2c1f9e044")
-	)
-	(wire
-		(pts
 			(xy 149.86 147.32) (xy 142.24 147.32)
 		)
 		(stroke
@@ -1296,6 +1276,26 @@
 			(type default)
 		)
 		(uuid "ffa760f1-9906-48c7-b685-373ef4eff27a")
+	)
+	(label "CHG_LED_3"
+		(at 175.26 104.14 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "a288da5f-579f-4487-bc96-f8ff1c9d8371")
+	)
+	(label "CHG_LED_3"
+		(at 139.7 130.81 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "eba3821d-3ed6-4457-95fb-4ea91362240f")
 	)
 	(hierarchical_label "REGN"
 		(shape input)
@@ -1721,7 +1721,7 @@
 				)
 			)
 		)
-		(property "Value" "100k"
+		(property "Value" "10k"
 			(at 63.5 50.8 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1764,7 +1764,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C25741"
+		(property "LCSC Part #" "C25744"
 			(at 63.5 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -1901,7 +1901,7 @@
 				)
 			)
 		)
-		(property "Value" "47k"
+		(property "Value" "422k"
 			(at 101.6 165.1 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1944,7 +1944,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C25792"
+		(property "LCSC Part #" "C144038"
 			(at 101.6 165.1 0)
 			(hide yes)
 			(show_name no)
@@ -1991,7 +1991,7 @@
 				)
 			)
 		)
-		(property "Value" "47k"
+		(property "Value" "10k"
 			(at 63.5 76.2 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2034,7 +2034,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C25792"
+		(property "LCSC Part #" "C25744"
 			(at 63.5 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -2067,7 +2067,7 @@
 		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom no)
-		(on_board no)
+		(on_board yes)
 		(in_pos_files no)
 		(dnp no)
 		(uuid "c502ddf0-656e-4904-a85b-0610d77c200c")
