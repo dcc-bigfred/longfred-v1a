@@ -1229,16 +1229,6 @@
 	)
 	(wire
 		(pts
-			(xy 185.42 104.14) (xy 172.72 104.14)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ef45625e-be62-48bb-90bb-7ccd00bba8bc")
-	)
-	(wire
-		(pts
 			(xy 104.14 132.08) (xy 104.14 137.16)
 		)
 		(stroke
@@ -1278,14 +1268,14 @@
 		(uuid "ffa760f1-9906-48c7-b685-373ef4eff27a")
 	)
 	(label "CHG_LED_3"
-		(at 175.26 104.14 0)
+		(at 172.72 104.14 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left bottom)
 		)
-		(uuid "a288da5f-579f-4487-bc96-f8ff1c9d8371")
+		(uuid "ac6b937a-7a32-479d-be26-5bbd97c296a9")
 	)
 	(label "CHG_LED_3"
 		(at 139.7 130.81 270)
@@ -1901,7 +1891,7 @@
 				)
 			)
 		)
-		(property "Value" "422k"
+		(property "Value" "442k"
 			(at 101.6 165.1 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1933,7 +1923,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor"
+		(property "Description" "442k 1% from /STAT to Q4 base. Same 0402 as R7 (C5101)."
 			(at 101.6 165.1 0)
 			(hide yes)
 			(show_name no)
@@ -1944,7 +1934,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C144038"
+		(property "LCSC Part #" "C5101"
 			(at 101.6 165.1 0)
 			(hide yes)
 			(show_name no)

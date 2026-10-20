@@ -802,6 +802,14 @@
     [
       "f3bf7da3-305c-4503-b456-8efedf6a16bf",
       "charging-led"
+    ],
+    [
+      "2f67573b-77d7-40cd-83e4-76f148397cfa",
+      "mcp-buttons"
+    ],
+    [
+      "2816d1db-8c33-4384-b144-48b53c808304",
+      "mcp-ui"
     ]
   ],
   "text_variables": {},

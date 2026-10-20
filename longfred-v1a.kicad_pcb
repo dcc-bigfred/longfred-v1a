@@ -4577,7 +4577,7 @@
 			(at 0.2725 1.1 180)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "f30a73ee-3c4c-49f6-96ec-1a220f949163")
+			(uuid "fdde4da0-392c-4b43-bb7b-ab532accf725")
 			(effects
 				(font
 					(size 1 1)
@@ -4588,7 +4588,8 @@
 		(property "Value" "NCV8177BMX330TCG"
 			(at 0.5 -1.74 180)
 			(layer "F.Fab")
-			(uuid "1d523f33-a36d-4e55-ad70-51a781c024bf")
+			(hide yes)
+			(uuid "37db9a69-281a-44eb-b2cb-5ec5741730bd")
 			(effects
 				(font
 					(size 1 1)
@@ -4601,7 +4602,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "14400e23-9e39-4307-82dd-f35544b50f72")
+			(uuid "7aefcb9e-8ee8-4218-b7ec-6b08ec238805")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4614,7 +4615,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "6dee713b-4432-4af9-9959-4e031d170d65")
+			(uuid "f0306295-8440-472b-94bd-aaa026b66143")
 			(effects
 				(font
 					(size 1.27 1.27)

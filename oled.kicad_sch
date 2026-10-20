@@ -4610,7 +4610,7 @@
 				)
 			)
 		)
-		(property "Value" "422k"
+		(property "Value" "442k"
 			(at 243.84 162.56 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4642,7 +4642,7 @@
 				)
 			)
 		)
-		(property "Description" "IREF. Rys. 1.6.2 daje 390 kΩ; tu ten sam 422 kΩ 0402 co RT2 (C144038). Prąd o około 7,6% niższy, nadal poniżej 12,5 µA."
+		(property "Description" "IREF. Rys. 1.6.2 daje 390 kΩ; tu ten sam 442 kΩ 0402 co R7 (C5101). Prąd o około 11,8% niższy, nadal poniżej 12,5 µA."
 			(at 243.84 162.56 0)
 			(hide yes)
 			(show_name no)
@@ -4653,7 +4653,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C144038"
+		(property "LCSC Part #" "C5101"
 			(at 243.84 162.56 0)
 			(hide yes)
 			(show_name no)
