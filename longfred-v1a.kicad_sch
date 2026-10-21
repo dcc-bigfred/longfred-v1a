@@ -7466,16 +7466,6 @@
 	)
 	(wire
 		(pts
-			(xy 113.03 118.11) (xy 125.73 118.11)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "302147ba-4b4d-4577-96d9-bcbbb23ac8c8")
-	)
-	(wire
-		(pts
 			(xy 189.23 251.46) (xy 210.82 251.46)
 		)
 		(stroke
@@ -7533,16 +7523,6 @@
 			(type default)
 		)
 		(uuid "3503bf92-ccb4-4109-a455-a6092c851122")
-	)
-	(wire
-		(pts
-			(xy 113.03 148.59) (xy 125.73 148.59)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "35360b67-05b5-4092-ae73-206b66b76d9f")
 	)
 	(wire
 		(pts
@@ -9396,16 +9376,6 @@
 	)
 	(wire
 		(pts
-			(xy 257.81 102.87) (xy 266.7 102.87)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ee18efeb-fafc-4b74-b14d-54fe53085900")
-	)
-	(wire
-		(pts
 			(xy 92.71 36.83) (xy 92.71 38.1)
 		)
 		(stroke
@@ -9644,16 +9614,6 @@
 		)
 		(uuid "0a036e06-6678-4032-bc0a-afe30c64893c")
 	)
-	(label "MCP_RST"
-		(at 257.81 102.87 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "0cdb7cd8-8ca7-4def-b463-40173ac2ebe0")
-	)
 	(label "REGN"
 		(at 234.95 76.2 0)
 		(effects
@@ -9823,16 +9783,6 @@
 			(justify right bottom)
 		)
 		(uuid "3d2f7420-9a3e-4c84-bcc1-31e157234fcd")
-	)
-	(label "MCP_RST"
-		(at 125.73 148.59 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "4103979a-4ef5-4185-91fe-6525919b6bf0")
 	)
 	(label "VBUS_FILT"
 		(at 99.06 30.48 0)
@@ -10323,16 +10273,6 @@
 			(justify left bottom)
 		)
 		(uuid "d300e3bd-70fe-428d-9ad5-f486723734f5")
-	)
-	(label "MCP_RST"
-		(at 125.73 118.11 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "d303ca18-d5bb-41f2-ad54-1e0eed996a32")
 	)
 	(label "BOOT"
 		(at 189.23 236.22 0)
@@ -13781,85 +13721,6 @@
 			(project "longfred-v1a"
 				(path "/a5b3c979-7dae-4948-9349-006ca57a641b"
 					(reference "R41")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+3V3")
-		(at 274.32 102.87 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "44df9c87-b59b-414c-8f8f-2d3809b6e45c")
-		(property "Reference" "#PWR066"
-			(at 270.51 102.87 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+3V3"
-			(at 278.13 102.8699 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Package_DFN_QFN:Diodes_UDFN3810-9_TYPE_B"
-			(at 274.32 102.87 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 274.32 102.87 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+3V3\""
-			(at 274.32 102.87 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "b6df535a-1509-4916-ae42-f6d22c3aaa29")
-		)
-		(instances
-			(project "longfred-v1a"
-				(path "/a5b3c979-7dae-4948-9349-006ca57a641b"
-					(reference "#PWR066")
 					(unit 1)
 				)
 			)
@@ -21723,107 +21584,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
-		(at 270.51 102.87 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "f45dde38-065b-4850-8d81-1e3a19575b8e")
-		(property "Reference" "R21"
-			(at 270.51 100.838 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "10k"
-			(at 270.51 102.87 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 270.51 102.87 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 270.51 102.87 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "10 kOhm pull-up on shared MCP /RESET."
-			(at 270.51 102.87 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Wiring" "Pin1 = /MCP_RST (U5.18 and U6.18). Pin2 = +3V3."
-			(at 270.51 102.87 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC Part #" "C25744"
-			(at 270.51 102.87 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "6697f8fb-2498-4b66-b792-139292bc72c4")
-		)
-		(pin "2"
-			(uuid "8e342817-b489-4939-91b1-fc503335b260")
-		)
-		(instances
-			(project "longfred-v1a"
-				(path "/a5b3c979-7dae-4948-9349-006ca57a641b"
-					(reference "R21")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:C")
 		(at 85.09 26.67 0)
 		(unit 1)
@@ -22754,16 +22514,6 @@
 				(justify right)
 			)
 		)
-		(pin "MCP_RST" input
-			(at 113.03 148.59 0)
-			(uuid "d5ca3e7b-cddc-4dd8-afea-b72205f826a6")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
 		(instances
 			(project "longfred-v1a"
 				(path "/a5b3c979-7dae-4948-9349-006ca57a641b"
@@ -22833,16 +22583,6 @@
 		(pin "MCP_INTA" tri_state
 			(at 113.03 115.57 0)
 			(uuid "2b10bf61-40d2-4f11-8783-a67efae80618")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "MCP_RST" input
-			(at 113.03 118.11 0)
-			(uuid "3f489448-7a64-4179-851b-da8b1c257eba")
 			(effects
 				(font
 					(size 1.27 1.27)
