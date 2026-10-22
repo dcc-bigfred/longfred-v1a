@@ -15359,7 +15359,7 @@
 				)
 			)
 		)
-		(property "Footprint" "longfred:SW_SPST_TL3305C"
+		(property "Footprint" "longfred:SW_SPST_XYECONN_TS010_4.5x4.5mm_H9.0mm_COMPAT"
 			(at 312.42 127 0)
 			(hide yes)
 			(show_name no)
@@ -15392,7 +15392,7 @@
 				)
 			)
 		)
-		(property "Wiring" "Pin1 = /EN (U1.4, R19, C11). Pin2 = GND."
+		(property "Wiring" "Pin1 = GND. Pin2 = /EN (U1.4, R19, C11)."
 			(at 312.42 127 0)
 			(hide yes)
 			(show_name no)
@@ -15403,7 +15403,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C2886901"
+		(property "LCSC Part #" "C22392222"
 			(at 312.42 127 0)
 			(hide yes)
 			(show_name no)

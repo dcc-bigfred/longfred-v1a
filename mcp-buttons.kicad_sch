@@ -2857,7 +2857,7 @@
 				)
 			)
 		)
-		(property "Footprint" "longfred:SW_SPST_TL3305C"
+		(property "Footprint" "longfred:SW_SPST_XYECONN_TS010_4.5x4.5mm_H9.0mm_COMPAT"
 			(at 129.54 35.56 0)
 			(hide yes)
 			(show_name no)
@@ -2890,7 +2890,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C2886901"
+		(property "LCSC Part #" "C22392222"
 			(at 129.54 35.56 0)
 			(hide yes)
 			(show_name no)
@@ -2958,7 +2958,7 @@
 				)
 			)
 		)
-		(property "Footprint" "longfred:SW_SPST_TL3305C"
+		(property "Footprint" "longfred:SW_SPST_XYECONN_TS010_4.5x4.5mm_H9.0mm_COMPAT"
 			(at 91.44 35.56 0)
 			(hide yes)
 			(show_name no)
@@ -2991,7 +2991,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C2886901"
+		(property "LCSC Part #" "C22392222"
 			(at 91.44 35.56 0)
 			(hide yes)
 			(show_name no)
@@ -3059,7 +3059,7 @@
 				)
 			)
 		)
-		(property "Footprint" "longfred:SW_SPST_TL3305C"
+		(property "Footprint" "longfred:SW_SPST_XYECONN_TS010_4.5x4.5mm_H9.0mm_COMPAT"
 			(at 40.64 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -3092,7 +3092,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C2886901"
+		(property "LCSC Part #" "C22392222"
 			(at 40.64 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -3394,7 +3394,7 @@
 				)
 			)
 		)
-		(property "Footprint" "longfred:SW_SPST_TL3305C"
+		(property "Footprint" "longfred:SW_SPST_XYECONN_TS010_4.5x4.5mm_H9.0mm_COMPAT"
 			(at 116.84 35.56 0)
 			(hide yes)
 			(show_name no)
@@ -3427,7 +3427,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C2886901"
+		(property "LCSC Part #" "C22392222"
 			(at 116.84 35.56 0)
 			(hide yes)
 			(show_name no)
@@ -3652,7 +3652,7 @@
 				)
 			)
 		)
-		(property "Footprint" "longfred:SW_SPST_TL3305C"
+		(property "Footprint" "longfred:SW_SPST_XYECONN_TS010_4.5x4.5mm_H9.0mm_COMPAT"
 			(at 64.77 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -3685,7 +3685,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C2886901"
+		(property "LCSC Part #" "C22392222"
 			(at 64.77 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -3753,7 +3753,7 @@
 				)
 			)
 		)
-		(property "Footprint" "longfred:SW_SPST_TL3305C"
+		(property "Footprint" "longfred:SW_SPST_XYECONN_TS010_4.5x4.5mm_H9.0mm_COMPAT"
 			(at 99.06 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -3786,7 +3786,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C2886901"
+		(property "LCSC Part #" "C22392222"
 			(at 99.06 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -3854,7 +3854,7 @@
 				)
 			)
 		)
-		(property "Footprint" "longfred:SW_SPST_TL3305C"
+		(property "Footprint" "longfred:SW_SPST_XYECONN_TS010_4.5x4.5mm_H9.0mm_COMPAT"
 			(at 110.49 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -3887,7 +3887,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C2886901"
+		(property "LCSC Part #" "C22392222"
 			(at 110.49 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -4056,7 +4056,7 @@
 				)
 			)
 		)
-		(property "Footprint" "longfred:SW_SPST_TL3305C"
+		(property "Footprint" "longfred:SW_SPST_XYECONN_TS010_4.5x4.5mm_H9.0mm_COMPAT"
 			(at 142.24 35.56 0)
 			(hide yes)
 			(show_name no)
@@ -4089,7 +4089,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C2886901"
+		(property "LCSC Part #" "C22392222"
 			(at 142.24 35.56 0)
 			(hide yes)
 			(show_name no)
@@ -4235,7 +4235,7 @@
 				)
 			)
 		)
-		(property "Footprint" "longfred:SW_SPST_TL3305C"
+		(property "Footprint" "longfred:SW_SPST_XYECONN_TS010_4.5x4.5mm_H9.0mm_COMPAT"
 			(at 76.2 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -4268,7 +4268,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C2886901"
+		(property "LCSC Part #" "C22392222"
 			(at 76.2 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -4336,7 +4336,7 @@
 				)
 			)
 		)
-		(property "Footprint" "longfred:SW_SPST_TL3305C"
+		(property "Footprint" "longfred:SW_SPST_XYECONN_TS010_4.5x4.5mm_H9.0mm_COMPAT"
 			(at 80.01 35.56 0)
 			(hide yes)
 			(show_name no)
@@ -4369,7 +4369,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C2886901"
+		(property "LCSC Part #" "C22392222"
 			(at 80.01 35.56 0)
 			(hide yes)
 			(show_name no)
@@ -4437,7 +4437,7 @@
 				)
 			)
 		)
-		(property "Footprint" "longfred:SW_SPST_TL3305C"
+		(property "Footprint" "longfred:SW_SPST_XYECONN_TS010_4.5x4.5mm_H9.0mm_COMPAT"
 			(at 121.92 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -4470,7 +4470,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C2886901"
+		(property "LCSC Part #" "C22392222"
 			(at 121.92 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -4616,7 +4616,7 @@
 				)
 			)
 		)
-		(property "Footprint" "longfred:SW_SPST_TL3305C"
+		(property "Footprint" "longfred:SW_SPST_XYECONN_TS010_4.5x4.5mm_H9.0mm_COMPAT"
 			(at 104.14 35.56 0)
 			(hide yes)
 			(show_name no)
@@ -4649,7 +4649,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C2886901"
+		(property "LCSC Part #" "C22392222"
 			(at 104.14 35.56 0)
 			(hide yes)
 			(show_name no)
@@ -4717,7 +4717,7 @@
 				)
 			)
 		)
-		(property "Footprint" "longfred:SW_SPST_TL3305C"
+		(property "Footprint" "longfred:SW_SPST_XYECONN_TS010_4.5x4.5mm_H9.0mm_COMPAT"
 			(at 87.63 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -4750,7 +4750,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C2886901"
+		(property "LCSC Part #" "C22392222"
 			(at 87.63 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -4999,7 +4999,7 @@
 				)
 			)
 		)
-		(property "Footprint" "longfred:SW_SPST_TL3305C"
+		(property "Footprint" "longfred:SW_SPST_XYECONN_TS010_4.5x4.5mm_H9.0mm_COMPAT"
 			(at 52.07 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -5032,7 +5032,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C2886901"
+		(property "LCSC Part #" "C22392222"
 			(at 52.07 54.61 0)
 			(hide yes)
 			(show_name no)
