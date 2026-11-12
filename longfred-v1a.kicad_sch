@@ -7236,6 +7236,26 @@
 	)
 	(wire
 		(pts
+			(xy 274.32 52.07) (xy 271.78 52.07)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1b8d8bb9-2cdd-4bf9-88ef-b76104a98b8a")
+	)
+	(wire
+		(pts
+			(xy 274.32 57.15) (xy 271.78 57.15)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1be6eea6-21f6-434f-8ac5-e309e691e3bc")
+	)
+	(wire
+		(pts
 			(xy 228.6 168.91) (xy 220.98 168.91)
 		)
 		(stroke
@@ -9734,6 +9754,16 @@
 		)
 		(uuid "2627089d-bbde-4d46-b3f8-d05492c698fa")
 	)
+	(label "BAT_NTC"
+		(at 271.78 57.15 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "29ca827c-865c-4b22-92fd-a63717ca4c20")
+	)
 	(label "ENC_SW_MCU"
 		(at 186.69 213.36 0)
 		(effects
@@ -9893,6 +9923,16 @@
 			(justify left bottom)
 		)
 		(uuid "6604fa19-ba18-41a6-903e-9a6fd80eb544")
+	)
+	(label "BAT_CELL"
+		(at 271.78 52.07 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "66e445d8-25b9-4714-83d8-cbe1f76da0ea")
 	)
 	(label "EN"
 		(at 299.72 121.92 0)
@@ -15333,10 +15373,10 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
+		(in_pos_files no)
+		(dnp yes)
 		(uuid "6354c26e-586c-43b8-b17a-62689e5d7718")
 		(property "Reference" "SW17"
 			(at 309.88 125.73 0)
@@ -16225,6 +16265,83 @@
 			(project "longfred-v1a"
 				(path "/a5b3c979-7dae-4948-9349-006ca57a641b"
 					(reference "R20")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 274.32 54.61 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "7e1a5a4a-a83a-4797-9f25-0db2f72f9c4e")
+		(property "Reference" "#PWR090"
+			(at 267.97 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 270.51 54.61 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 274.32 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 274.32 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 274.32 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "4c2d5274-031d-4562-adda-43df696f254e")
+		)
+		(instances
+			(project "longfred-v1a"
+				(path "/a5b3c979-7dae-4948-9349-006ca57a641b"
+					(reference "#PWR090")
 					(unit 1)
 				)
 			)
@@ -20449,6 +20566,99 @@
 			(project "longfred-v1a"
 				(path "/a5b3c979-7dae-4948-9349-006ca57a641b"
 					(reference "L4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_01x03")
+		(at 279.4 54.61 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files no)
+		(dnp yes)
+		(uuid "dd57f207-98ff-4d8d-a091-62128c3a71a6")
+		(property "Reference" "J12"
+			(at 279.4 49.53 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "BAT_DNP"
+			(at 279.4 59.69 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical"
+			(at 279.4 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 279.4 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Optional 1x3 2.54 mm pin header in parallel with J2. Three holes, not assembled."
+			(at 279.4 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Wiring" "Pin1 = /BAT_CELL, same net as J2.1. Pin2 = GND, same net as J2.2. Pin3 = /BAT_NTC, same net as J2.3. DNP: optional goldpin. J2 remains the pack connector. Do not route this tap as a second charge loop."
+			(at 279.4 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "3"
+			(uuid "87a20188-6c63-4413-8d60-da4dea0bef7a")
+		)
+		(pin "2"
+			(uuid "3179871a-5c85-42bb-acbb-c6964931286c")
+		)
+		(pin "1"
+			(uuid "8e6ba8fc-cde3-47ce-9234-28fed273e298")
+		)
+		(instances
+			(project "longfred-v1a"
+				(path "/a5b3c979-7dae-4948-9349-006ca57a641b"
+					(reference "J12")
 					(unit 1)
 				)
 			)

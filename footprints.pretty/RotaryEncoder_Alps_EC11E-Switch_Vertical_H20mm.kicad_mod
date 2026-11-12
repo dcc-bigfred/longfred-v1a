@@ -7,7 +7,7 @@
 	(property "Reference" "SW15"
 		(at 7.55 -5.7 0)
 		(layer "F.SilkS")
-		(uuid "8fa5b19e-4bcf-4a29-a322-8994d3c2e8b4")
+		(uuid "6d6b1844-727a-4908-b82d-a7252e4951d2")
 		(effects
 			(font
 				(size 1 1)
@@ -18,7 +18,8 @@
 	(property "Value" "EC11"
 		(at 7.25 10.6 0)
 		(layer "F.Fab")
-		(uuid "c4ed4519-2c8e-432f-8907-ae1cc1891d3a")
+		(hide yes)
+		(uuid "5baec3f1-940e-4a1b-9d07-863a936f2f5b")
 		(effects
 			(font
 				(size 1 1)
@@ -30,7 +31,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "e9d5b9fc-dc3c-4c8d-8df5-6807ed87c1d3")
+		(uuid "234e5d06-d54c-4e4c-9bec-ff6b3dbeb834")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -41,7 +42,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "aa15061a-deaf-4cc3-862f-5e01d74ee9a8")
+		(uuid "67c74f43-72de-44e1-b86f-d5f061cfc49d")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -53,7 +54,20 @@
 		(unlocked yes)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "cbd470f5-207a-4260-803c-6e9bfd205377")
+		(uuid "73cb8bcd-986a-473d-8359-8e23be386d86")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "LCSC Part #" "C470754"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "544e966d-282c-4422-9406-1c76183c20ad")
 		(effects
 			(font
 				(size 1 1)
@@ -64,7 +78,7 @@
 	(property ki_fp_filters "RotaryEncoder*Switch*")
 	(sheetname "/")
 	(sheetfile "longfred-v1a.kicad_sch")
-	(attr through_hole)
+	(attr through_hole exclude_from_pos_files exclude_from_bom)
 	(duplicate_pad_numbers_are_jumpers no)
 	(fp_line
 		(start -0.3 -1.6)
@@ -74,7 +88,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "1b908320-6f73-4286-8a8d-3a16795df077")
+		(uuid "fc5b2a8f-27a1-421a-b600-f85e490fd4aa")
 	)
 	(fp_line
 		(start 0 -1.3)
@@ -84,7 +98,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "b90a4932-3ba4-4f3d-a4ad-1ef1f63f7402")
+		(uuid "245d2390-c998-42d9-8446-23009b7cc60a")
 	)
 	(fp_line
 		(start 0.3 -1.6)
@@ -94,18 +108,18 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "6937c37d-7ccb-4a66-8ec5-a43de68a0ef1")
+		(uuid "b8adc892-9763-49ca-a807-37a5753cc570")
 	)
 	(fp_rect
-		(start 1.35 -3.1)
-		(end 13.65 9.2)
+		(start 1.35 -3.4)
+		(end 13.65 9.05)
 		(stroke
 			(width 0.05)
 			(type default)
 		)
 		(fill no)
 		(layer "Edge.Cuts")
-		(uuid "56f63684-e6e6-488b-bf5f-8cf3d0231cf6")
+		(uuid "0ada81f4-91d8-491a-afd4-101cee7a9de8")
 	)
 	(fp_line
 		(start -1.5 -4.6)
@@ -115,7 +129,7 @@
 			(type solid)
 		)
 		(layer "F.CrtYd")
-		(uuid "a7f52ae3-2bca-4d7e-ab74-3f4b10da36ca")
+		(uuid "333d064d-1e1b-4c5c-baf3-01276cf8d3de")
 	)
 	(fp_line
 		(start -1.5 -4.6)
@@ -125,7 +139,7 @@
 			(type solid)
 		)
 		(layer "F.CrtYd")
-		(uuid "2416b7f2-d3fb-48a2-9ba1-af95516f83c0")
+		(uuid "48255857-5fad-4b02-bf98-d85e21a48756")
 	)
 	(fp_line
 		(start 16 9.6)
@@ -135,7 +149,7 @@
 			(type solid)
 		)
 		(layer "F.CrtYd")
-		(uuid "f71b8b60-7ad2-44d0-9ff0-be489f64294e")
+		(uuid "1d8a6898-a0ee-4d20-a559-0eb94a3e1635")
 	)
 	(fp_line
 		(start 16 9.6)
@@ -145,21 +159,21 @@
 			(type solid)
 		)
 		(layer "F.CrtYd")
-		(uuid "a0bb8e76-519f-4ae5-a2de-fe9e388ef0a3")
+		(uuid "899b2760-bbaa-450e-9b32-7e14edd1939e")
 	)
 	(pad "" np_thru_hole circle
 		(at 1.85 11.15)
 		(size 2.75 2.75)
 		(drill 2.75)
 		(layers "*.Cu" "*.Mask")
-		(uuid "8aa24980-ec4e-4474-afa4-4c7eeda2a052")
+		(uuid "0fe022e4-bd5a-4307-81c9-98f4c096e0e0")
 	)
 	(pad "" np_thru_hole circle
 		(at 18.85 11.15)
 		(size 2.75 2.75)
 		(drill 2.75)
 		(layers "*.Cu" "*.Mask")
-		(uuid "13f79502-4698-4a6c-aa6a-7ee523931a7f")
+		(uuid "6af38667-9076-4522-a67f-8a3395299b38")
 	)
 	(pad "A" thru_hole rect
 		(at 0 0)
@@ -167,7 +181,7 @@
 		(drill 1)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
-		(uuid "6a7c6fb3-b4fd-46b7-8cca-166be3e2fc62")
+		(uuid "ae71b30a-e269-475a-97fb-31f068c68c00")
 	)
 	(pad "B" thru_hole circle
 		(at 0 5)
@@ -175,7 +189,7 @@
 		(drill 1)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
-		(uuid "d974abb7-48cf-41cb-af38-82cc1770dee9")
+		(uuid "745dec30-7551-4eec-b39b-0a6717c26ca1")
 	)
 	(pad "C" thru_hole circle
 		(at 0 2.5)
@@ -183,7 +197,7 @@
 		(drill 1)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
-		(uuid "65024e59-965a-4d2c-a336-57244df81075")
+		(uuid "4dccd8b6-66e0-46db-ab2c-09bd13c6fea0")
 	)
 	(pad "S1" thru_hole circle
 		(at 15.05 5)
@@ -191,7 +205,7 @@
 		(drill 1)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
-		(uuid "eeea9f97-463f-4539-9bd1-af869ac07c96")
+		(uuid "453ac00a-edf7-4561-856f-0b5304ca37cc")
 	)
 	(pad "S2" thru_hole circle
 		(at 15.05 0)
@@ -199,18 +213,18 @@
 		(drill 1)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
-		(uuid "28ae7171-d7fc-4759-985a-3b691010b466")
+		(uuid "8af9fc93-4cfd-4be4-adf4-81c5a5fa6254")
 	)
 	(embedded_fonts no)
 	(model "${KIPRJMOD}/3dmodels/RotaryEncoder_Alps_EC11E-Switch_Vertical_H20mm.step"
 		(offset
-			(xyz 1.5 3 0)
+			(xyz 1.5 3 -6.5)
 		)
 		(scale
 			(xyz 1 1 1)
 		)
 		(rotate
-			(xyz -90 0 0)
+			(xyz -90 -0 -0)
 		)
 	)
 )

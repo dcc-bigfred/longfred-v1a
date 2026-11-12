@@ -1763,6 +1763,207 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Switch:SW_SPDT_MSM"
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "SW"
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "SW_SPDT_MSM"
+				(at 0 -5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at -13.97 11.43 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 -7.62 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Switch, single pole double throw, center OFF position"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "switch spdt single-pole double-throw ON-OFF-ON"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "SW_SPDT_MSM_0_1"
+				(circle
+					(center -2.032 0)
+					(radius 0.4572)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.651 0.254) (xy 1.651 2.286)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 2.032 2.54)
+					(radius 0.4572)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 2.032 0)
+					(radius 0.4572)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 2.032 -2.54)
+					(radius 0.4572)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "SW_SPDT_MSM_1_1"
+				(rectangle
+					(start -3.175 3.81)
+					(end 3.175 -3.81)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(pin passive line
+					(at 5.08 2.54 180)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 -2.54 180)
+					(length 2.54)
+					(name "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "power:+3V3"
 			(power global)
 			(pin_numbers
@@ -2133,6 +2334,17 @@
 			(embedded_fonts no)
 		)
 	)
+	(text "Direction switch (ON-OFF-ON)"
+		(exclude_from_sim no)
+		(at 97.79 50.8 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "3f3940ab-9cb6-4fff-b01e-451b1b94724e")
+	)
 	(text "5-way joystick"
 		(exclude_from_sim no)
 		(at 116.586 79.502 0)
@@ -2143,21 +2355,11 @@
 		)
 		(uuid "4fa4e871-2f08-4478-ab92-bb002003123e")
 	)
-	(text "Direction switch"
-		(exclude_from_sim no)
-		(at 91.948 76.2 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-		(uuid "caa6c728-7a02-4006-9245-5f408f4f2490")
-	)
 	(junction
-		(at 86.36 85.09)
+		(at 100.33 57.15)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "3899d2e3-a7ea-43d7-8cb9-f90a01e4a427")
+		(uuid "191b926c-7720-4408-a524-c5c2a6238a31")
 	)
 	(junction
 		(at 151.13 102.87)
@@ -2201,14 +2403,6 @@
 		(at 133.35 85.09)
 		(uuid "ca2553a9-3de9-4041-b92c-1ec2b223cea6")
 	)
-	(no_connect
-		(at 133.35 57.15)
-		(uuid "d43874bc-0933-4473-89d0-af17c5cfc9f5")
-	)
-	(no_connect
-		(at 91.44 80.01)
-		(uuid "fc37902e-dce1-452f-bee5-f636380380c4")
-	)
 	(wire
 		(pts
 			(xy 162.56 105.41) (xy 162.56 102.87)
@@ -2228,16 +2422,6 @@
 			(type default)
 		)
 		(uuid "156f9d47-0ec5-44c8-b2f7-24b6f50473a2")
-	)
-	(wire
-		(pts
-			(xy 133.35 59.69) (xy 101.6 59.69)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "34b5388b-3b51-44ea-8c37-ca9a2d1b14f1")
 	)
 	(wire
 		(pts
@@ -2261,13 +2445,23 @@
 	)
 	(wire
 		(pts
-			(xy 86.36 85.09) (xy 91.44 85.09)
+			(xy 101.6 57.15) (xy 99.06 57.15)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "4b8e3835-f676-49cf-9f09-8067b417d29c")
+		(uuid "47402e06-21c3-4706-957c-3d463625107d")
+	)
+	(wire
+		(pts
+			(xy 114.3 54.61) (xy 114.3 57.15)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "509a65d9-afa5-42f9-a95f-1a1119d37734")
 	)
 	(wire
 		(pts
@@ -2321,6 +2515,26 @@
 	)
 	(wire
 		(pts
+			(xy 114.3 57.15) (xy 133.35 57.15)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8fe67bac-aa98-4354-b4c8-71768f0a1c8e")
+	)
+	(wire
+		(pts
+			(xy 111.76 59.69) (xy 133.35 59.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "959d6b6d-1835-4802-8d68-73507b8d9b37")
+	)
+	(wire
+		(pts
 			(xy 168.91 95.25) (xy 179.07 95.25)
 		)
 		(stroke
@@ -2328,6 +2542,16 @@
 			(type default)
 		)
 		(uuid "9d3b266f-657d-4949-9e90-5be3b6af37dc")
+	)
+	(wire
+		(pts
+			(xy 111.76 54.61) (xy 114.3 54.61)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "abc7c9bf-54a6-4b48-a557-6a5a8733d1fd")
 	)
 	(wire
 		(pts
@@ -2371,16 +2595,6 @@
 	)
 	(wire
 		(pts
-			(xy 101.6 59.69) (xy 101.6 82.55)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d4531c9f-ca83-4a4d-a1c2-6f0eca4dcc1c")
-	)
-	(wire
-		(pts
 			(xy 168.91 90.17) (xy 179.07 90.17)
 		)
 		(stroke
@@ -2388,16 +2602,6 @@
 			(type default)
 		)
 		(uuid "ddac37ad-48f2-4420-b36d-6255926210cd")
-	)
-	(wire
-		(pts
-			(xy 86.36 85.09) (xy 86.36 87.63)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "fcb8d215-e69e-4956-9c4a-7ef70f83a099")
 	)
 	(label "JOY_U"
 		(at 125.73 72.39 180)
@@ -2448,6 +2652,26 @@
 			(justify left bottom)
 		)
 		(uuid "82b4ce6e-7ee4-4f16-bf89-7a4ca0a032d0")
+	)
+	(label "DIR_REV"
+		(at 120.65 59.69 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "aeefb579-e6dc-48e9-b420-9f57b1e7cde3")
+	)
+	(label "DIR_FWD"
+		(at 120.65 57.15 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "b22baac0-b432-4d29-b7f8-e89b9936561f")
 	)
 	(label "JOY_R"
 		(at 111.76 87.63 0)
@@ -2612,6 +2836,83 @@
 	)
 	(symbol
 		(lib_id "power:GND")
+		(at 99.06 57.15 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "18d94f68-1ce2-41e8-b60a-802518f7b3f1")
+		(property "Reference" "#PWR01"
+			(at 92.71 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 95.25 57.15 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 99.06 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 99.06 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 99.06 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f4c8d9a7-be71-4c34-a63b-91eeab8c1fec")
+		)
+		(instances
+			(project "longfred-v1a"
+				(path "/a5b3c979-7dae-4948-9349-006ca57a641b/2816d1db-8c33-4384-b144-48b53c808304"
+					(reference "#PWR01")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
 		(at 168.91 57.15 90)
 		(unit 1)
 		(body_style 1)
@@ -2761,85 +3062,6 @@
 			(project "longfred-v1a"
 				(path "/a5b3c979-7dae-4948-9349-006ca57a641b/2816d1db-8c33-4384-b144-48b53c808304"
 					(reference "#PWR080")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 86.36 85.09 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "4b17f52c-7ac4-4e34-828e-209d3dcac2ac")
-		(property "Reference" "#PWR01"
-			(at 80.01 85.09 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 82.55 85.0899 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" ""
-			(at 86.36 85.09 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 86.36 85.09 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 86.36 85.09 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "dffba4f3-61b8-4e17-bd8f-2b4a0b2d8132")
-		)
-		(instances
-			(project "longfred-v1a"
-				(path "/a5b3c979-7dae-4948-9349-006ca57a641b/2816d1db-8c33-4384-b144-48b53c808304"
-					(reference "#PWR01")
 					(unit 1)
 				)
 			)
@@ -3214,7 +3436,7 @@
 				)
 			)
 		)
-		(property "Wiring" "TCA9555PWR addr 0x21. Pin 24 VCC +3V3, pin 12 GND, C27 100 nF across them. Pin 21 A0 +3V3, pins 2 and 3 A1/A2 GND. Pin 22 SCL = I2C_SCL, pin 23 SDA = I2C_SDA, pin 1 INT = MCP_INTA (open-drain, pull-up R22 on mcp-buttons, no second pull-up). P10-P14 pins 13-17 = JOY_U/D/L/R/OK on J6.1/3/2/5/6. P15 pin 18 = J8.2 direction COM. P00-P07 and P16/P17 left open. No RESET pin."
+		(property "Wiring" "TCA9555PWR addr 0x21. Pin 24 VCC +3V3, pin 12 GND, C27 100 nF across them. Pin 21 A0 +3V3, pins 2 and 3 A1/A2 GND. Pin 22 SCL = I2C_SCL, pin 23 SDA = I2C_SDA, pin 1 INT = MCP_INTA (open-drain, pull-up R22 on mcp-buttons, no second pull-up). P10-P14 pins 13-17 = JOY_U/D/L/R/OK on J6.1/3/2/5/6. P15 pin 18 = J8.3 and P16 pin 19 = J8.1, direction throws (J8.2 COM = GND). P00-P07 and P17 left open. No RESET pin."
 			(at 151.13 74.93 0)
 			(hide yes)
 			(show_name no)
@@ -3308,7 +3530,7 @@
 	)
 	(symbol
 		(lib_id "power:PWR_FLAG")
-		(at 86.36 87.63 0)
+		(at 100.33 57.15 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3318,7 +3540,7 @@
 		(dnp no)
 		(uuid "94544863-f6eb-451f-b96e-b493f5226126")
 		(property "Reference" "#FLG02"
-			(at 86.36 85.725 0)
+			(at 100.33 55.245 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3329,7 +3551,7 @@
 			)
 		)
 		(property "Value" "PWR_FLAG"
-			(at 86.36 83.82 0)
+			(at 97.79 53.34 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3339,7 +3561,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 86.36 87.63 0)
+			(at 100.33 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3350,7 +3572,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 86.36 87.63 0)
+			(at 100.33 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3361,7 +3583,7 @@
 			)
 		)
 		(property "Description" "Special symbol for telling ERC where power comes from"
-			(at 86.36 87.63 0)
+			(at 100.33 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3618,8 +3840,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Switch:SW_SPDT")
-		(at 96.52 82.55 180)
+		(lib_id "Switch:SW_SPDT_MSM")
+		(at 106.68 57.15 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3629,7 +3851,7 @@
 		(dnp yes)
 		(uuid "e1e1c271-485a-4850-b5aa-b163d7030b57")
 		(property "Reference" "J8"
-			(at 96.52 86.36 0)
+			(at 106.68 53.34 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3639,7 +3861,7 @@
 			)
 		)
 		(property "Value" "DIR"
-			(at 96.52 78.74 0)
+			(at 106.68 60.96 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3649,7 +3871,7 @@
 			)
 		)
 		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical"
-			(at 96.52 82.55 0)
+			(at 106.68 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3659,8 +3881,8 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://superelektronika.pl/gb/switches/46303040-lever-switch-spdt-mts-102-1-4-inch-4260460774330.html"
-			(at 96.52 82.55 0)
+		(property "Datasheet" ""
+			(at 106.68 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3670,8 +3892,8 @@
 				)
 			)
 		)
-		(property "Description" "MTS-102 SPDT ON-ON FWD/REV lever. Footprint pad 2 is the physical COM."
-			(at 96.52 82.55 0)
+		(property "Description" "MTS-103 SPDT ON-OFF-ON FWD/STOP/REV lever. Footprint pad 2 is the physical COM."
+			(at 106.68 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3681,8 +3903,8 @@
 				)
 			)
 		)
-		(property "MPN" "MTS-102"
-			(at 96.52 82.55 0)
+		(property "MPN" "MTS-103"
+			(at 106.68 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3692,8 +3914,8 @@
 				)
 			)
 		)
-		(property "Wiring" "Pin2 B (COM, center pad) = /SW_DIR to U6.26 GPA5. Pin1 A to GND (FWD throws to GND). Pin3 C no-connect."
-			(at 96.52 82.55 0)
+		(property "Wiring" "Pin2 COM (center pad) = GND. Pin1 = U6.19 P16, pin3 = U6.18 P15, both on TCA9555 internal pull-ups. Middle position: P15 and P16 high = STOP; one throw pulls its pin low. Straight 1:1 cable to connector board J8."
+			(at 106.68 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
