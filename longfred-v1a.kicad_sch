@@ -19769,7 +19769,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C18077718.html"
 			(at 205.74 38.1 0)
 			(hide yes)
 			(show_name no)
@@ -19802,7 +19802,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C189893"
+		(property "LCSC Part #" "C18077718"
 			(at 205.74 38.1 0)
 			(hide yes)
 			(show_name no)
