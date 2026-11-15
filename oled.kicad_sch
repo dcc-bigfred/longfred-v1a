@@ -5861,7 +5861,7 @@
 				)
 			)
 		)
-		(property "Footprint" "longfred:Hirose_FH34SRJ-30S-0.5SH_1x30-1MP_P0.50mm_Horizontal"
+		(property "Footprint" "longfred:Hirose_FH34SRJ-30S-0.5SH_1x30-1MP_P0.50mm_Horizontal_Reversed"
 			(at 266.7 134.62 0)
 			(hide yes)
 			(show_name no)
