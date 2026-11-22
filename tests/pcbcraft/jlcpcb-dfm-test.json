@@ -1,0 +1,9 @@
+{
+  "type": "JLCPCBDFM",
+  "spec": {
+    "project": "../../longfred-v1a.kicad_pro",
+    "maskColor": "green",
+    "rails": ["top", "bottom"],
+    "allowOverhang": ["J1"]
+  }
+}
