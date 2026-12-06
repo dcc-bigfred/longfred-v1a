@@ -1,0 +1,19 @@
+# KiCad
+*-backups/
+*.kicad_prl
+_autosave-*
+fp-info-cache
+*.lck
+~*
+*.net
+*.xml
+
+# Local tool state
+.pcbcraft/
+.konnect/
+snapshots/
+
+# OS / editor
+.DS_Store
+*~
+*.swp
